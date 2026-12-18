@@ -11,18 +11,31 @@
   (2. e4 {[%name 2.e4 (partie du centre)]} exd4 3. Qxd4
     (3. Nf3 Bb4+ 4. c3 dxc3 5. Nxc3 Bxc3+ 6. bxc3 d6 {Un pion de plus pour les Noirs (pas 6...Cf6 ? 7.e5).} 7. Bc4 Nc6)
     3... Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O {Avance de développement et ...Te8 contre e4.})
-  (2. d5 {[%name 2.d5]} Bc5 3. e4 d6 4. Bd3 Ne7 {...0-0, ...f5 : un Est-Indien en mieux.})
-  (2. e3 exd4 3. exd4 d5 {Structure symétrique tranquille : ...Fd6, ...Cf6, ...0-0.})
+  (2. d5 {[%name 2.d5]} Bc5 {Ton coup : le fou vise f2.} 3. e4
+    (3. c4 d6 4. Nc3 f5 {...Cf6, ...0-0 : jeu actif à l'aile roi.})
+    3... d6
+      (3... Qh4 {Ton coup habituel : piégeux (4.Dd2 ?? Dxe4+), mais 3...d6 est plus solide.})
+    4. Bd3 Ne7 {...0-0, ...f5 : un Est-Indien en mieux.})
+  (2. c3 {[%name 2.c3]} exd4 3. cxd4 d5 {Une structure d'échange : ...Cc6, ...Ff5, ...Fd6.} 4. Nc3 c6 5. Bf4 Bf5)
+  (2. c4 {[%name 2.c4]} exd4 3. Qxd4 Nc6 {Tempo sur la dame.} 4. Qd1 Nf6 5. Nc3 Bb4 {Développement rapide : ...0-0, ...Te8.})
+  (2. e3 {[%name 2.e3]} exd4 3. exd4 d5 {Structure symétrique tranquille : ...Fd6, ...Cf6, ...0-0.})
 2... Nc6 3. Nf3
   (3. Bf4 {[%name 3.Ff4]} Qe7 4. Nf3 {Transpose dans la ligne principale.} Qb4+ 5. Bd2 Qxb2 6. Bc3 Bb4 7. Qd2 Bxc3 8. Qxc3 Qc1#)
   (3. Nc3 Nxe5 4. Nf3 d6 {Pion récupéré, position normale : ...Cf6, ...Fe7, ...0-0.})
   (3. e4 Nxe5 4. Nc3 Bc5 5. f4 Nc6 6. Nf3 d6 {Les Noirs ont récupéré le pion ; ...Cf6, ...0-0.})
-  (3. f4 d6 4. e4 dxe5 5. Qxd8+ Kxd8 6. fxe5 Nxe5 {Pion récupéré, finale égale.})
+  (3. f4 d6
+    (3... Bc5 {Ton coup habituel : jouable, mais 3...d6 ! récupère le pion plus vite.})
+    4. e4 dxe5 5. Qxd8+ Kxd8 6. fxe5 Nxe5 {Pion récupéré, finale égale.})
 3... Qe7 {Attaque e5 une deuxième fois.}
 4. Bf4 {[%name 4.Ff4 (ligne principale)] La défense naturelle… qui tombe dans le piège.}
   (4. Qd5 {[%name 4.Dd5]} f6 {On rend le pion pour ouvrir le jeu.} 5. exf6 Nxf6 6. Qb3 d5 {Développement rapide : ...Fd7, ...0-0-0, ...Ce4.} 7. Nc3 Bd7)
-  (4. Nc3 {[%name 4.Cc3]} Nxe5 5. Bf4 Nxf3+ 6. gxf3 c6 {Pion récupéré, structure blanche abîmée.})
-  (4. Bg5 {[%name 4.Fg5]} f6 5. exf6 Nxf6 6. Nc3 Qf7 {...Fb4, ...0-0 : développement rapide.})
+  (4. Nc3 {[%name 4.Cc3]} Nxe5 5. Bf4
+    (5. Nxe5 Qxe5 {Pion récupéré.} 6. e4 Bb4 7. Bd2 Nf6 8. Bd3 {Jeu égal : ...0-0, ...d6.})
+    5... Nxf3+ 6. gxf3 c6 {Pion récupéré, structure blanche abîmée.})
+  (4. e3 Nxe5 5. Nxe5 Qxe5 {Pion récupéré : ...Cf6, ...Fb4, ...0-0.} 6. Nc3 c6)
+  (4. Bg5 {[%name 4.Fg5]} f6
+    (4... Qb4+ {Ton coup habituel : il espère 5.Fd2 ? Dxb2, mais après 5.Cc3 ! les Blancs sont nettement mieux.})
+    5. exf6 Nxf6 6. Nc3 Qf7 {...Fb4, ...0-0 : développement rapide.})
   (4. e4 {[%name 4.e4]} d6 5. Bg5 Qe6 6. exd6 Qxe4+ 7. Be2 Bxd6 {Pion récupéré, pièces actives.})
   (4. Qd2 Nxe5 5. Nc3 c6 6. e4 d5 {Pion récupéré, ...Cf6, ...Fd6.})
 4... Qb4+ {Double attaque : b2 et f4.}
@@ -31,7 +44,9 @@
   (5. Qd2 Qxb2 6. Qc3 Bb4 {La dame blanche est clouée.} 7. Qxb4 Nxb4 {Les Noirs gagnent du matériel.})
 5... Qxb2 {[%name 5...Dxb2]}
 6. Bc3 {[%name Le piège de l'Englund] La faute la plus fréquente.}
-  (6. Nc3 {[%name 6.Cc3 (la bonne défense)] La réfutation : les Blancs développent et piègent la dame.} Bb4 7. Rb1 Qa3 8. Rb3 Qa5 9. a3 Bxc3 10. Bxc3 Qc5 {Les Noirs ont récupéré du matériel : ...Cge7, ...0-0.})
+  (6. Nc3 {[%name 6.Cc3 (la bonne défense)] La réfutation : les Blancs développent et piègent la dame.} Bb4 7. Rb1 Qa3
+    (7... Qxc3 {Tu joues souvent ce sacrifice de dame : la dame contre deux pièces, Stockfish le juge moins bon que 7...Da3.} 8. Bxc3 Bxc3+ 9. Nd2)
+    8. Rb3 Qa5 9. a3 Bxc3 10. Bxc3 Qc5 {Les Noirs ont récupéré du matériel : ...Cge7, ...0-0.})
 6... Bb4 {Le clou décisif.}
 7. Qd2
   (7. Bxb4 Nxb4 {Menace ...Dxa1 et ...Cxc2+.} 8. Na3 Qxa3 {Les Noirs ont une pièce de plus.})

@@ -11,6 +11,7 @@ import { spawn } from 'node:child_process';
 import { Chess } from 'chess.js';
 import { parseTree } from './pgn.mjs';
 import { OPENINGS } from '../repertoire/openings.mjs';
+import { PROFILE } from '../repertoire/profile.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const args = process.argv.slice(2);
@@ -267,7 +268,7 @@ async function main() {
   let nb = 0; for (const t of trees) for (const _ of allNodes(t.root)) nb++;
   console.log(`  ${trees.length} ouvertures, ${nb} positions`);
   await annotate(trees);
-  const out = { generated: new Date().toISOString(), engine: NO_ENGINE ? null : `Stockfish (profondeur ${DEPTH}, ${MULTIPV} lignes)`, openings: [], puzzles: [] };
+  const out = { generated: new Date().toISOString(), engine: NO_ENGINE ? null : `Stockfish (profondeur ${DEPTH}, ${MULTIPV} lignes)`, profile: PROFILE, openings: [], puzzles: [] };
   for (const { op, root } of trees) {
     qualify(op, root);
     const lines = buildLines(op, root);

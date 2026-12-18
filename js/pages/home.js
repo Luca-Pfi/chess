@@ -1,4 +1,5 @@
-import { openings, allLines, puzzles, engineInfo, generated } from '../data.js';
+import { openings, allLines, puzzles, engineInfo, generated, profile } from '../data.js';
+import { md, escapeHtml } from '../util.js';
 import { allItems, isDue, stats } from '../store.js';
 import { opCard } from './common.js';
 
@@ -30,6 +31,15 @@ export function render(app) {
       <p class="small muted" style="margin:.8rem 0 0">${puzzles.length} exercices tactiques · ${engineInfo ? 'Analyse : ' + engineInfo : 'Analyse moteur non générée'}${generated ? ' · mis à jour le ' + new Date(generated).toLocaleDateString('fr-FR') : ''}</p>
     </div>
   </section>
+
+  ${profile ? `<div class="section-title"><h2>Ton profil</h2><span class="tag">${profile.games} parties chess.com · ${escapeHtml(profile.period)}</span></div>
+  <div class="plan-grid two">
+    <div class="panel"><h3>♟️ Ton style</h3><ul>${profile.style.map(t => `<li>${md(t)}</li>`).join('')}</ul>
+      <p class="small muted" style="margin:.4rem 0 0">Elo : rapide ${profile.ratings.rapide} · blitz ${profile.ratings.blitz} · bullet ${profile.ratings.bullet} (${escapeHtml(profile.timeControls)}).</p></div>
+    <div class="panel"><h3>💪 Points forts</h3><ul>${profile.strengths.map(t => `<li>${md(t)}</li>`).join('')}</ul>
+      <h3 style="margin-top:.8rem">🔧 À travailler en priorité</h3><ul>${profile.toWork.map(t => `<li>${md(t)}</li>`).join('')}</ul>
+      <p class="small muted" style="margin:.4rem 0 0">${md(profile.outside)}</p></div>
+  </div>` : ''}
 
   <div class="section-title"><h2>Avec les Blancs</h2><span class="tag white">1.e4</span></div>
   <div class="grid cols-3">${openings.filter(o => o.color === 'white').map(opCard).join('')}</div>

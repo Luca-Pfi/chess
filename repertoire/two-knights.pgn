@@ -8,11 +8,18 @@
     (5. O-O {[%name 4.d4 exd4 5.0-0]} Nxe4 6. Re1 d5 7. Bxd5 Qxd5 8. Nc3 Qh5 9. Nxe4 Be6 {Les Noirs ont un pion de plus : ...Fe7, ...0-0-0.})
     (5. Ng5 d5 6. exd5 Qe7+ 7. Kf1 Ne5 {Les Noirs sont mieux : le roi blanc a perdu le roque.})
     5... d5 {Contre-attaque au centre.} 6. Bb5 Ne4 7. Nxd4 Bd7 8. Bxc6 bxc6 9. O-O Bc5 {...0-0, ...f6 : jeu actif et paire de fous.})
-  (4. d3 {[%name 4.d3 (Giuoco Pianissimo)]} Bc5 5. c3
-    (5. Ng5 O-O 6. Nxf7 Rxf7 7. Bxf7+ Kxf7 {Deux pièces contre tour et pion : avantage noir.})
-    5... d6 6. O-O a6 {On garde le fou : ...Fa7, ...0-0, ...h6, ...Fe6.} 7. a4 h6)
-  (4. Nc3 {[%name 4.Cc3]} Nxe4 {Le coup de la fourchette.} 5. Nxe4 d5 {La fourchette récupère la pièce.} 6. Bd3 dxe4 7. Bxe4 Bd6 {Jeu égal et actif : ...0-0, ...f5 parfois.} 8. O-O O-O)
-  (4. O-O {[%name 4.0-0]} Nxe4 5. Bd5
+  (4. d3 {[%name 4.d3 (Giuoco Pianissimo)]} h6 {Ton coup : on empêche Cg5 avant de sortir le fou.}
+    (4... Bc5 {Aussi bon.} 5. c3 (5. Ng5 O-O 6. Nxf7 Rxf7 7. Bxf7+ Kxf7 {Deux pièces contre tour et pion : avantage noir.}) 5... d6 6. O-O a6 7. a4 h6)
+    5. c3
+      (5. O-O Bc5 6. c3 d6 {Même plan : ...a6, ...Fa7, ...0-0.})
+      (5. Nc3 Bc5 6. Be3 Bb6 {On garde le fou : ...d6, ...0-0.})
+    5... Bc5 6. b4 Bb6 7. a4 a6 {Le fou garde sa diagonale : ...d6, ...0-0, ...Fe6.} 8. O-O d6)
+  (4. Nc3 {[%name 4.Cc3]} Nxe4 {Le coup de la fourchette.} 5. Nxe4
+    (5. Bxf7+ {Tes adversaires le jouent souvent contre toi.} Kxf7 6. Nxe4 d5 {! Le centre noir chasse les cavaliers.} 7. Ng3 e4 8. Ng1 {Les Noirs ont la paire de fous et le centre : ...h5-h4, ...Fd6, ...Rg8.})
+    5... d5 {La fourchette récupère la pièce.} 6. Bd3 dxe4 7. Bxe4 Bd6 {Jeu égal et actif : ...0-0, ...f5 parfois.} 8. O-O O-O)
+  (4. O-O {[%name 4.0-0]} Nxe4 {Le pion e4 n'est plus défendu.}
+    (4... Bc5 {Ton coup habituel : solide (+0,1), mais 4...Cxe4 ! est plus fort.} 5. d3 d6)
+    5. Bd5
     (5. Re1 d5 6. Bxd5 Qxd5 7. Nc3 Nxc3 {Les Noirs gardent une pièce de plus.})
     5... Nf6 6. Bxc6 dxc6 7. Nxe5 Bd6 {La paire de fous et le développement : ...0-0, ...Te8.})
   (4. c3 Nxe4 5. O-O d5 6. Bb5 Bd6 {Un pion de plus et un beau centre.})
@@ -22,12 +29,15 @@
   (5. Bxd5 Nxd5 6. exd5 Qxg5 {Les Noirs ont une pièce de plus.})
 5... Nd4 {[%name Variante Fritz] ! Et surtout pas 5...Cxd5 ? 6.Cxf7 ! (Fried Liver).}
 6. c3 {[%name 6.c3 (principale)] Chasse le cavalier.}
-  (6. d6 {[%name 6.d6]} Qxd6 7. Bxf7+ Ke7 8. Bb3 Nxb3 9. axb3 h6 10. Nf3 e4 {La paire de fous et le centre compensent le roi en e7 : ...Rf7, ...Tg8, ...Fe7.} 11. Ng1)
+  (6. d6 {[%name 6.d6]} Qxd6 7. Bxf7+
+    (7. Nxf7 Qc6 {! Ton coup : la dame attaque le fou c4 et g2 en même temps.} 8. O-O Qxc4 9. Nxh8 Qxc2 {Les Noirs ont une pièce de plus et la dame blanche est attaquée.})
+    7... Ke7 8. Bb3 Nxb3 9. axb3 h6 10. Nf3 e4 {La paire de fous et le centre compensent le roi en e7 : ...Rf7, ...Tg8, ...Fe7.} 11. Ng1)
   (6. Nc3 {[%name 6.Cc3]} h6 7. Nf3 Bg4 8. Be2 Bf5 9. d3 Bd6 {Développement harmonieux, pression sur e2/c2.})
   (6. d3 {[%name 6.d3]} b5 {On chasse le fou.} 7. c3 bxc4 8. cxd4 Qxd5 {Les Noirs ont la paire de fous et le centre.})
   (6. O-O {[%name 6.0-0]} h6 7. Nf3 Bg4 8. Re1 Bd6 {Pression sur f3 : ...Cxf3+, ...0-0.})
   (6. Nxf7 {[%name 6.Cxf7 ?]} Kxf7 {Le sacrifice ne marche pas : les Noirs ont une pièce de plus.} 7. d3 b5 {Après 8.Fb3 Cxb3 9.axb3 Dxd5, les Noirs ont une pièce de plus et un beau centre.} 8. Bb3 Nxb3 9. axb3 Qxd5)
 6... b5 {Le fou n'a plus de bonne case.}
+  (6... Nf5 {Ton coup habituel : jouable (+0,8), mais 6...b5 ! (+0,6) est le cœur de la variante Fritz.} 7. d3 Nxd5 8. O-O)
 7. Bf1 {La meilleure retraite.}
   (7. Bd3 Bf5 {On échange le bon fou blanc.} 8. Bxf5 Nxf5 9. O-O Qxd5)
   (7. Bb3 Nxb3 8. Qxb3 Qxd5 {La paire de fous et le pion récupéré : avantage noir.})
@@ -40,6 +50,6 @@
 8... Qxg5 9. Bxb5+ Kd8 {Le roi se met à l'abri derrière les pièces : ...Fb7, ...Tb8.}
 10. Qf3 {[%name 10.Df3]}
   (10. O-O Bb7 11. Qf3 Rb8 {Position dynamique : ...Txb5 ou ...Cf4 selon les cas.})
-10... exd4 11. Bc6 {Attaque la tour a8.} Nf4 {Contre-attaque sur g2 et d3.} 12. h4 {Le meilleur coup : la dame garde g2 et la tour pourra sortir par h3.}
+10... exd4 11. Bc6 {Attaque la tour a8.} Nf4 {Contre-attaque sur g2 et d3.} 12. h4 {Le meilleur coup : il chasse la dame g5 avec gain de temps.}
   (12. g3 Nh3 {Le cavalier contrôle f2 et g1 : le roque est impossible. Puis ...Tb8 et ...De5+.})
 12... Qc5 13. O-O Ne2+ 14. Qxe2 Qxc6 {Position dynamique et équilibrée : ...Fb7, ...Tb8 et le pion d4 gêne les Blancs.}

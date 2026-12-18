@@ -50,6 +50,7 @@ function renderPlan(c, op) {
     <div class="panel"><h3>⚡ Pièges à connaître</h3>${list(op.traps)}</div>
     <div class="panel"><h3>⚠️ Erreurs à éviter</h3>${list(op.mistakes)}</div>
   </div>
+  ${op.games ? `<div class="panel" style="margin-top:1rem"><h3>📊 Dans tes parties chess.com <span class="muted small">(${escapeHtml(op.games.summary)})</span></h3>${list(op.games.notes)}<p class="small muted" style="margin:.4rem 0 0">Analyse de tes parties de 2025-2026. Pour des chiffres à jour : <a href="#/parties">Mes parties</a>.</p></div>` : ''}
   <p style="margin-top:1rem"><a class="btn" href="#/ouverture/${op.id}?tab=explorer">Explorer les lignes sur l'échiquier →</a></p>`;
 }
 

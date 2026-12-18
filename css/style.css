@@ -162,6 +162,7 @@ cg-board square.oc.move-dest { background: radial-gradient(transparent 0%, trans
 .plan-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 1rem; }
 .plan-grid .panel { margin: 0; }
 .plan-grid .panel + .panel { margin-top: 0; }
+.plan-grid.two { grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); }
 .verdict { border-left: 3px solid var(--orange); }
 
 /* ---------- entraînement ---------- */

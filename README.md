@@ -27,6 +27,7 @@ C'est un site statique hébergé sur GitHub Pages : pas de compte, pas de serveu
   4. 🤖 **Meilleur coup de l'ordi** : trouve le coup que Stockfish préfère. Ce n'est pas toujours celui du répertoire !
   5. 🗂️ **Cartes** : révise les plans et les objectifs de tête.
 - **Analyse** : un échiquier libre avec Stockfish 19 qui tourne dans le navigateur (WebAssembly). Il indique si la position fait partie de ton répertoire et ce que tu y as joué dans tes parties.
+- **Ton profil** : sur l'accueil, ton style et tes résultats par ouverture, tirés de tes 1 390 parties chess.com (2025-2026). Chaque fiche d'ouverture a aussi un encart « Dans tes parties » avec tes écarts les plus fréquents.
 - **Mes parties** : importe tes parties chess.com (API publique) pour voir ton score par ouverture, les moments où tu sors de la théorie et les réponses adverses que le répertoire ne couvre pas encore. Tu peux ensuite t'entraîner sur ces positions.
 
 La notation est en français (R, D, T, F, C), avec un bouton en bas de page pour passer en notation anglaise.
@@ -80,7 +81,7 @@ css/style.css
 js/                   application (modules ES, sans build)
   pages/              accueil, ouvertures, entraînement, analyse, mes parties
 data/repertoire.js    répertoire généré + analyses Stockfish
-repertoire/           sources : PGN + textes des plans
+repertoire/           sources : PGN, textes des plans, profil de jeu
 tools/                build (parseur PGN, analyse Stockfish)
 vendor/               chessground, chess.js, Stockfish 19 (WASM)
 ```

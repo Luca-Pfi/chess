@@ -5,6 +5,11 @@
 export const OPENINGS = [
   {
     id: 'tennison', pgn: 'tennison.pgn', color: 'white', eco: 'A06 / B01',
+    games: { summary: "68 parties, 57 %", notes: [
+      "Tu arrives toujours au Tennison par 1.e4 d5 2.Cf3, jamais par 1.Cf3.",
+      "Contre 3...Cf6, tu joues surtout 4.d3 (le piège 5...h6 ?? 6.Cxf7) : l'ordi préfère **4.Fc4 !** (-0,5 au lieu de -1,3). Après 4.d3 exd3 5.Fxd3, la réponse 5...Cc6 t'a posé problème (37 %).",
+      "Contre 3...Dd5 4.d3 exd3, tu reprends 5.Fxd3 : joue plutôt **5.Cc3 !** avec tempo sur la dame."
+    ] },
     name: 'Gambit Tennison', short: 'Tennison',
     moves: '1.e4 d5 2.Cf3 dxe4 3.Cg5',
     tagline: 'Contre la Scandinave : on offre e4 pour attaquer f7 dès le 3e coup.',
@@ -47,6 +52,12 @@ export const OPENINGS = [
   },
   {
     id: 'smith-morra', pgn: 'smith-morra.pgn', color: 'white', eco: 'B21',
+    games: { summary: "102 parties, 46 %", notes: [
+      "Score moyen (46 %) : le Smith-Morra demande de connaître les plans (De2, Td1, Tac1) plus que des pièges.",
+      "Contre 2...Cc6, tu joues 3.Cf3 cxd4 4.c3 (25 % sur 8 parties) : **3.d5 !** chasse le cavalier avec un gros avantage.",
+      "3...Cc6 (14 parties) et 5...e5 (10 parties) reviennent souvent contre toi : ces lignes sont maintenant dans le répertoire.",
+      "Tu joues souvent 6.Fb5 au lieu de 6.Fc4 : jouable, mais le fou c4 vise f7 et e6."
+    ] },
     name: 'Gambit Smith-Morra', short: 'Smith-Morra',
     moves: '1.e4 c5 2.d4 cxd4 3.c3',
     tagline: 'Contre la Sicilienne : un pion pour le développement et les colonnes c et d.',
@@ -63,6 +74,7 @@ export const OPENINGS = [
       "Contre ...d6 + ...Cf6 trop tôt, frappe avec e5 ! (le pion d6 est cloué par la colonne d).",
       "Contre ...Fg4 ? en début de partie : Fxf7+ ! puis Cg5+ et Dxg4.",
       "Contre ...Cge7 (système e6/a6) : Fg5 ! pour gêner le développement noir.",
+      "Contre 2...Cc6 : 3.d5 ! chasse le cavalier (bien mieux que 3.Cf3).",
     ],
     planMedium: [
       "Tours en c1 et d1 : la colonne d vise d6, la colonne c vise la dame noire en c7.",
@@ -89,6 +101,13 @@ export const OPENINGS = [
   },
   {
     id: 'vienna', pgn: 'vienna.pgn', color: 'white', eco: 'C25-C29',
+    games: { summary: "244 parties, 58 %", notes: [
+      "Ton ouverture la plus jouée et la plus rentable.",
+      "Contre 2...Cc6 3.Fc4 Cf6, tu joues 4.Cf3 (60 %) : c'est maintenant la ligne du répertoire. Évite **4.f4 ?** (35 %) : 4...Cxe4 ! est très fort.",
+      "Contre 3...Fc5, 4.Dg4 marche très bien (92 % quand les Noirs répondent 4...Df6 ?).",
+      "L'attaque Paulsen ne t'a rapporté que 37,5 % (12 parties) : c'est la ligne à travailler en priorité (5...Cxc3 et 5...f5).",
+      "Contre 2...d6, tu joues 3.h3 : jouable, mais **3.d4 !** est plus fort."
+    ] },
     name: 'Partie viennoise (attaque Paulsen)', short: 'Viennoise',
     moves: '1.e4 e5 2.Cc3 Cf6 3.f4 d5 4.fxe5 Cxe4 5.Df3',
     tagline: 'Contre 1...e5 : Cc3 puis f4, et l’attaque Paulsen 5.Df3 dans le gambit de Vienne.',
@@ -104,7 +123,8 @@ export const OPENINGS = [
       "Après 5.Df3 Cc6 : 6.Fb5 ! puis 7.dxc3 (et non bxc3) pour ouvrir le fou c1.",
       "Après 5.Df3 f5 : 6.d3 pour chasser le cavalier e4, puis Ce2/g3/Fg2.",
       "Contre 3...exf4 : 4.e5 ! (le cavalier n'a plus de bonne case : Cg4 ?? et Ch5 ? perdent la pièce).",
-      "Contre 2...Cc6 : 3.Fc4 puis d3, f4 et Cf3 (une Viennoise « à la manière du gambit du roi refusé »).",
+      "Contre 2...Cc6 : 3.Fc4. Après 3...Cf6, 4.Cf3 (ton coup) ou 4.d3, puis d3 et Ca4 contre le fou c5. Après 3...Fc5 ou 3...Fb4 : 4.Dg4 ! attaque g7.",
+      "Contre 2...Fb4 : 3.Cd5 puis b4 si le fou recule en a5.",
     ],
     planMedium: [
       "Pion e5 + fou en f4 + tour en f1 : la case f7 et le roi noir sont visés.",
@@ -132,6 +152,10 @@ export const OPENINGS = [
   },
   {
     id: 'caro-bd3', pgn: 'caro-bd3.pgn', color: 'white', eco: 'B12',
+    games: { summary: "49 parties, 48 %", notes: [
+      "Presque toujours 3...dxe4 4.Fxe4 Cf6 5.Ff3 Ff5 contre toi : ton **6.g4 !** est le premier choix de l'ordi.",
+      "Contre 3...e6, ton 4.e5 donne une bonne Française avance (+0,6)."
+    ] },
     name: 'Caro-Kann avec 3.Fd3', short: 'Caro-Kann 3.Fd3',
     moves: '1.e4 c6 2.d4 d5 3.Fd3',
     tagline: 'Une arme surprise : le fou défend e4 et l’on joue pour e5 et une attaque sur le roi.',
@@ -146,6 +170,7 @@ export const OPENINGS = [
     planShort: [
       "Contre 3...Cf6 ?! : 4.e5 ! et si 4...Cfd7, 5.e6 ! est un gambit très fort.",
       "Contre 3...dxe4 4.Fxe4 Cf6 : 5.Ff3 (sûr) ; 5.Fd3 Dxd4 6.Cf3 est l'option gambit.",
+      "Après 5.Ff3 Ff5 : 6.g4 ! (ton coup, et le premier choix de l'ordi) chasse le fou, puis h4-h5.",
       "Contre 3...e6 : 4.Cf3 puis 0-0, e5 ou exd5 selon la position.",
       "Contre 3...Fg4 ?? : 4.Dxg4 gagne une pièce.",
     ],
@@ -172,6 +197,10 @@ export const OPENINGS = [
   },
   {
     id: 'orthoschnapp', pgn: 'orthoschnapp.pgn', color: 'white', eco: 'C00',
+    games: { summary: "57 parties après 2.c4, 57 % ; 25 parties dans le gambit 4.Db3, 38 %", notes: [
+      "Après 2.c4, les Noirs jouent souvent autre chose que 2...d5 (2...c6, 2...c5, 2...b6) et tu marques bien.",
+      "Dans le gambit lui-même (4.Db3 dxe4 5.Fc4), ton score n'est que de 38 % : c'est l'ouverture la plus risquée de ton répertoire. Connais bien **5...Df6**, la réponse la plus fréquente contre toi."
+    ] },
     name: 'Gambit Orthoschnapp (contre la Française)', short: 'Orthoschnapp',
     moves: '1.e4 e6 2.c4 d5 3.cxd5 exd5 4.Db3',
     tagline: 'Contre la Française : Db3 vise b7 et d5, puis Fc4 vise f7.',
@@ -211,6 +240,13 @@ export const OPENINGS = [
   },
   {
     id: 'englund', pgn: 'englund.pgn', color: 'black', eco: 'A40',
+    games: { summary: "172 parties, 47 %", notes: [
+      "Ta réponse systématique à 1.d4.",
+      "Ligne principale 3.Cf3 De7 4.Ff4 Db4+ 5.Fd2 Dxb2 : beaucoup d'adversaires trouvent 6.Cc3 !. Après 7.Tb1, tu joues souvent 7...Dxc3 ?! (38 %) : **7...Da3** est meilleur.",
+      "4.Cc3 Cxe5 5.Cxe5 Dxe5 t'a coûté cher (32 % sur 11 parties) : la position est égale, il faut juste bien se développer (...Fb4, ...Cf6, ...0-0).",
+      "Contre 2.c3 (27 %) et 2.e3 (14 %), réponds 2...exd4 : ces lignes sont maintenant dans le répertoire.",
+      "Contre 2.d5, ton 2...Fc5 marche très bien (71 %)."
+    ] },
     name: 'Gambit Englund', short: 'Englund',
     moves: '1.d4 e5 2.dxe5 Cc6 3.Cf3 De7',
     tagline: 'Contre 1.d4 : le pion e5 est donné pour tendre des pièges dès le 6e coup.',
@@ -227,6 +263,7 @@ export const OPENINGS = [
       "Après 5.Fd2 Dxb2 6.Fc3 ? : 6...Fb4 ! 7.Dd2 Fxc3 8.Dxc3 Dc1# !",
       "Contre 4.Dd5 : 4...f6 ! ouvre le jeu et le fou f8.",
       "Contre 4.Cc3 : 4...Cxe5 récupère le pion.",
+      "Contre 2.c3, 2.e3 ou 2.c4 : 2...exd4 et développement rapide. Contre 2.d5 : 2...Fc5 !.",
     ],
     planMedium: [
       "Si les Blancs ont joué 6.Cc3 ! : Fb4, Da3/Da5, Cge7 et grand ou petit roque selon la position.",
@@ -249,6 +286,10 @@ export const OPENINGS = [
   },
   {
     id: 'jaenisch', pgn: 'jaenisch.pgn', color: 'black', eco: 'C63',
+    games: { summary: "29 parties, 41 %", notes: [
+      "Ton score le plus faible avec les Noirs.",
+      "Les Blancs jouent rarement 4.Cc3 contre toi : 4.d3 (8 parties, 38 %), 4.Fxc6 et 4.exf5 sont plus fréquents. Révise surtout ces lignes."
+    ] },
     name: 'Gambit Jaenisch (Schliemann)', short: 'Jaenisch',
     moves: '1.e4 e5 2.Cf3 Cc6 3.Fb5 f5',
     tagline: 'Contre l’Espagnole : ...f5 ! attaque e4 et ouvre la colonne f.',
@@ -288,6 +329,12 @@ export const OPENINGS = [
   },
   {
     id: 'two-knights', pgn: 'two-knights.pgn', color: 'black', eco: 'C55-C57',
+    games: { summary: "96 parties, 58 % ; variante Fritz : 33 parties, 65 %", notes: [
+      "La variante Fritz te réussit. Contre 6.d6, ton **6...Dxd6 7.Cxf7 Dc6 !** a gagné 10 parties sur 10.",
+      "Contre 6.c3, tu joues 6...Cf5 : jouable, mais **6...b5 !** est le cœur de la Fritz.",
+      "Contre 4.d3, ton 4...h6 (66 %) est devenu la ligne du répertoire.",
+      "Contre 4.Cc3 Cxe4, le sacrifice 5.Fxf7+ te pose problème (25 %) : **5...Rxf7 6.Cxe4 d5 !** et les Noirs sont mieux."
+    ] },
     name: 'Défense des deux cavaliers (variante Fritz)', short: 'Deux cavaliers / Fritz',
     moves: '1.e4 e5 2.Cf3 Cc6 3.Fc4 Cf6 4.Cg5 d5 5.exd5 Cd4',
     tagline: 'Contre l’Italienne : 3...Cf6, et contre 4.Cg5 (tentative de Fried Liver), la variante Fritz 5...Cd4 !.',
@@ -297,7 +344,7 @@ export const OPENINGS = [
       "Ne jamais reprendre 5...Cxd5 ? (Fried Liver).",
       "Avec 5...Cd4 : menacer ...Cxc2+ et ...b5 pour gagner du temps sur le fou c4.",
       "Récupérer le pion d5 et jouer avec des pièces actives (Dxg5, Fb7, colonne b).",
-      "Contre les lignes calmes (4.d3) : Fc5, d6, h6 et 0-0.",
+      "Contre 4.d3 : 4...h6 (ton coup) puis ...Fc5, ...a6, ...d6 et ...0-0.",
     ],
     planShort: [
       "4.Cg5 d5 5.exd5 Cd4 ! 6.c3 b5 ! 7.Ff1 Cxd5 et maintenant 8.cxd4 Dxg5 ou 8.Ce4 Ce6.",

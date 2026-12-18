@@ -6,6 +6,7 @@ export const engineInfo = R.engine;
 export const generated = R.generated;
 export const openings = R.openings;
 export const puzzles = R.puzzles || [];
+export const profile = R.profile || null;
 
 export const nodes = new Map();          // id -> node
 export const fenIndex = new Map();       // fenKey -> [{ op, node }]

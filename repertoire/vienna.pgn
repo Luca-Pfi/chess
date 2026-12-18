@@ -6,19 +6,41 @@
 2... Nf6 {[%name Gambit de Vienne]}
   (2... Nc6 {[%name 2...Cc6]} 3. Bc4 {Le fou vise f7 ; f4 viendra plus tard.} Nf6
     (3... Bc5 4. Qg4 {Menace Dxg7 : les Noirs doivent se tordre.} Kf8
-      (4... g6 5. Qf3 {Menace Dxf7# ! Les Noirs doivent encore se défendre.} Nf6 6. Nge2 d6 7. d3 {Puis Fg5, 0-0-0 ou h4-h5 : attaque directe.})
+      (4... g6 5. Qf3 {Menace Dxf7# ! Les Noirs doivent encore se défendre.}
+        (5. Qg3 {Aussi bon que 5.Df3 (tu le joues avec succès). Évite en revanche 5.Cd5 ?! qui rate la menace sur f7.})
+        5... Nf6 6. Nge2 d6 7. d3 {Puis Fg5, 0-0-0 ou h4-h5 : attaque directe.})
       (4... Qf6 5. Nd5 {Attaque la dame et c7.} Qxf2+ 6. Kd1 {Le roi blanc est exposé mais la menace Dxg7 et Cxc7 est terrible.} Kf8 7. Nh3 Qd4 8. d3)
       5. Qf3 {Le roi noir a perdu le roque.} Nf6 6. Nge2 d6 7. d3 {Puis Fg5, h3 et g4 : attaque sur l'aile roi.})
-    (3... Bb4 4. Nge2 Nf6 5. O-O O-O 6. d3 {Puis Fg5 et f4.})
-    4. d3 {Solide : on prépare f4.} Bc5
+    (3... Bb4 4. Qg4 {Ton coup habituel, et meilleur que 4.Cge2 : on attaque g7.}
+      (4. Qh5 {L'ordi préfère encore 4.Dh5 : même idée, avec e5 et f7 en plus.})
+      4... Bxc3
+      (4... Nf6 5. Qxg7 {Le pion g7 tombe.} Rf8 6. Nd5 {Puis Cxb4 ou Fh6 : gros avantage blanc.})
+      (4... g6 5. Qf3 {Menace Dxf7#.} Nf6 6. Nd5 Nxd5 7. Bxd5 O-O 8. c3 {La paire de fous et le centre.})
+      (4... Kf8 5. Qh5 {Le roi noir a perdu le roque.} g6 6. Qf3 Nf6 7. Nge2 {Puis d3, h4-h5.})
+      5. bxc3 Qf6 6. Qg3 {On évite l'échange des dames : la paire de fous compense les pions doublés.} Qg6 7. Ne2 d6 8. d3 {Puis Fe3, 0-0 et f4.})
+    4. Nf3 {Ton coup habituel : développement naturel. (L'ordi préfère de peu 4.d3.)}
+      (4. d3 {Le choix de l'ordi : solide, on prépare f4.} Bc5
       (4... Na5 5. Nge2 {On garde le fou : s'il est échangé, la structure dxc4 contrôle d5.} c6 6. O-O d5 7. exd5 cxd5 8. Bb5+ {Puis d4 : le pion d5 noir est isolé.})
       (4... Bb4 5. Nf3 d6 6. O-O Bxc3 7. bxc3 {La paire de fous ; puis Te1, h3, d4.})
       (4... Be7 5. f4 d6 6. Nf3 {Le gambit du roi refusé en mieux.})
-    5. f4 {Le gambit du roi avec Cc3 et Fc4 déjà sortis.} d6 6. Nf3 {Puis Ca4 pour éliminer le fou c5, ou f5 et attaque.} O-O 7. Na4)
-  (2... Bc5 {[%name 2...Fc5]} 3. Nf3 {Attaque e5.} d6
+      5. f4 {Le gambit du roi avec Cc3 et Fc4 déjà sortis.} d6 6. Nf3 {Puis Ca4 pour éliminer le fou c5, ou f5 et attaque.} O-O 7. Na4)
+      (4. f4 {Tu le joues souvent (35 % de réussite) : c'est une erreur, car 4...Cxe4 ! profite du fou c4 non défendu et donne l'avantage aux Noirs.} Nxe4)
+    4... Bc5 {La réponse la plus jouée contre toi.}
+      (4... Bb4 5. Nd5 {On attaque le fou b4.} Nxe4 6. Qe2 Nf6 7. Nxb4 Nxb4 8. Qxe5+ Qe7 {Pion récupéré : égalité dynamique.})
+      (4... Nxe4 {Le truc de la fourchette.} 5. Nxe4 d5 6. Bd3 dxe4 7. Bxe4 Bd6 8. d4 {Position ouverte et égale : 0-0, Te1, c3.})
+      (4... d6 5. Ng5 {! Les Noirs ont oublié f7.} d5 6. exd5 Na5 7. Bb5+ Bd7 8. Qe2 {Un pion de plus.})
+    5. d3 d6 6. Na4 {On élimine le fou c5 (ou il recule et perd du temps).} Bb6 7. O-O O-O 8. c3 {Puis Cxb6, h3, Te1 : jeu tranquille avec la paire de fous.})
+  (2... Bc5 {[%name 2...Fc5]} 3. Nf3 {Attaque e5.}
+    (3. Bc4 {Ton coup habituel : correct aussi (+0,1). Contre 3...d6, joue 4.Ca4 ! pour éliminer le fou ; contre 3...Cc6, 4.Dg4 !.})
+    3... d6
     (3... Nc6 4. Nxe5 {Le truc de la fourchette : si ...Cxe5, 5.d4.} Nxe5 5. d4 Bd6 6. dxe5 Bxe5 7. Bd3 {La paire de fous et le centre.})
     4. d4 exd4 5. Nxd4 Nf6 6. Bf4 {Puis Dd2 et 0-0-0 : attaque à la Sicilienne.})
-  (2... d6 {[%name 2...d6]} 3. d4 Nf6 4. Nf3 Nbd7 5. Bc4 Be7 6. O-O O-O 7. a4 {Philidor : jeu d'espace, Te1, h3 et Fa2.})
+  (2... d6 {[%name 2...d6]} 3. d4 {On prend le centre tout de suite (+0,6).}
+    (3. h3 {Ton coup habituel : jouable (+0,3), mais 3.d4 ! est plus fort.})
+    3... Nf6 4. Nf3 Nbd7 5. Bc4 Be7 6. O-O O-O 7. a4 {Philidor : jeu d'espace, Te1, h3 et Fa2.})
+  (2... Bb4 {[%name 2...Fb4]} 3. Nd5 {Ton coup : le cavalier attaque le fou b4.} Ba5
+    (3... c6 4. Nxb4 {Le fou b4 tombe : 3...c6 ? était une grosse erreur.})
+    4. b4 {Le fou a5 est chassé.} c6 5. Qg4 {Attaque g7 : le cavalier d5 n'est pas encore pris.} g6 6. bxa5 {La paire de fous et des cases noires affaiblies.})
 3. f4 {Le gambit de Vienne.}
 3... d5 {[%name Ligne principale] La réponse principale : on rend coup pour coup au centre.}
   (3... exf4 4. e5 {Le cavalier f6 n'a plus de bonne case.} Ng8

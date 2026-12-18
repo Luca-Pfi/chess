@@ -12,7 +12,11 @@
       (5... Nf6 6. exf7+ Kxf7 7. Nf3 {Le roi noir ne roquera pas : 0-0, Te1, Ce5.})
       (5... Nb6 6. exf7+ Kxf7 7. Nf3 {Même idée : Ce5+, 0-0, Te1.})
     6. Qh5+ g6 7. Bxg6+ {La case f7 est vide : le roi noir n'a plus de défense.} hxg6 8. Qxg6# {Échec et mat !})
-  (3... e6 {[%name 3...e6]} 4. Nf3 dxe4 5. Bxe4 Nf6 6. Bd3 {Puis 0-0, c4, Cc3 : plus d'espace pour les Blancs.} c5 7. O-O)
+  (3... e6 {[%name 3...e6]} 4. e5 {Ton coup : une Française avance où le fou c8 noir est enfermé.}
+    (4. Nc3 {Le plus fort selon l'ordi (+0,9) : si 4...dxe4 5.Cxe4 Dxd4 6.Cf3, énorme avance de développement.})
+    4... c5
+      (4... Nd7 5. c3 c5 6. Ne2 {Puis 0-0, f4 et Cd2-f3 : beaucoup d'espace.})
+    5. c3 Nc6 6. Nf3 Nge7 7. O-O {Puis Te1, Ca3-c2 et h4 : on tient d4 et on attaque à l'aile roi.})
   (3... g6 {[%name 3...g6]} 4. e5 {On bloque le fou g7.} Bg7 5. Nf3 Bg4 6. c3 {Puis 0-0, Cbd2, h3 : structure Française avancée confortable.})
   (3... e5 {[%name 3...e5]} 4. dxe5 dxe4 5. Bxe4 Qxd1+ 6. Kxd1 {Finale sans dames où le pion e5 blanc gêne les Noirs.} Bc5 7. Ke2 {Puis Cf3, Fe3 et Cbd2.})
   (3... Qb6 {[%name 3...Db6]} 4. Nc3 {On défend d4 indirectement en développant.} dxe4 5. Nxe4 Bf5 6. Nf3 Bxe4 7. Bxe4 e6 8. O-O {La paire de fous.})
@@ -28,4 +32,8 @@
 5... Bf5
   (5... e5 6. dxe5 Qxd1+ 7. Bxd1 Ng4 8. Nf3 {Le pion e5 est défendu : Ff4, Cc3, 0-0.})
   (5... g6 6. Ne2 Bg7 7. O-O O-O 8. c3 {Puis Cd2, Te1 : position solide avec un léger avantage d'espace.})
-6. Ne2 {Puis Cg3 pour chasser le fou f5, 0-0 et c3.} e6 7. O-O {Les Blancs ont un jeu facile : Cg3, c3, Ff4 et Cd2-c4.} Bd6 8. Ng3 Bg6 9. c3
+6. g4 {Ton coup, et le premier choix de l'ordi : on chasse le fou avec gain de temps.}
+  (6. Ne2 {Plus calme : Cg3 pour chasser le fou f5, 0-0 et c3.} e6 7. O-O {Jeu facile : Cg3, c3, Ff4 et Cd2-c4.} Bd6 8. Ng3 Bg6 9. c3)
+6... Bg6
+  (6... Be6 7. g5 Nd5 8. Ne2 {Puis c4 et Cbc3 : le fou e6 bloque le pion e7.})
+7. h4 {Menace h5 et le fou g6 est piégé.} h5 8. g5 Nd5 9. Ne2 {Puis Cbc3 et Cf4 : beaucoup d'espace à l'aile roi.} e5 10. dxe5 {On prend : si 10...Cd7, 11.Fxd5 cxd5 12.Dxd5.}
