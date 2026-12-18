@@ -75,6 +75,8 @@ npm run build
 
 Le build signale aussi les coups du répertoire que Stockfish juge nettement moins bons que son meilleur coup.
 
+Ensuite, commite et pousse sur `main` : le site en ligne se met à jour tout seul en une minute environ, grâce à `.github/workflows/pages.yml`.
+
 ## Structure
 
 ```
@@ -86,6 +88,7 @@ data/repertoire.js    répertoire généré + analyses Stockfish
 repertoire/           sources : PGN, textes des plans, profil de jeu
 tools/                build (parseur PGN, analyse Stockfish)
 vendor/               chessground, chess.js, Stockfish 19 (WASM)
+.github/workflows/    déploiement automatique sur GitHub Pages
 ```
 
 ## Crédits et licence
