@@ -1,0 +1,33 @@
+[Event "Gambit Orthoschnapp"]
+[White "Répertoire"]
+
+{Gambit Orthoschnapp contre la Française : 1.e4 e6 2.c4 d5 3.cxd5 exd5 4.Db3.}
+1. e4 e6 2. c4 {[%name Orthoschnapp]}
+2... d5
+  (2... c5 {[%name 2...c5]} 3. Nf3 Nc6 4. d4 cxd4 5. Nxd4 {Une Sicilienne avec le bloc Maroczy (c4/e4) : Cc3, Fe2, 0-0, Fe3.})
+  (2... e5 {[%name 2...e5]} 3. Nf3 Nc6 4. d4 exd4 5. Nxd4 {Les Noirs ont perdu un temps avec ...e6-e5.})
+  (2... Nf6 3. e5 Ng8 4. d4 {Un énorme centre.})
+  (2... b6 3. d4 Bb7 4. Nc3 {Centre idéal : Fd3, Cf3, 0-0.})
+3. cxd5 exd5
+  (3... Qxd5 4. exd5 {La dame noire est prise par le pion e4 !})
+4. Qb3 {Le gambit : la dame attaque d5 et b7.}
+4... dxe4 {[%name 4...dxe4 (accepté)]}
+  (4... Nf6 {[%name 4...Cf6]} 5. e5 {On chasse le cavalier.} Ne4
+    (5... Nfd7 6. Qxd5 {Le pion d5 n'est plus défendu par la dame.})
+    6. d4 c5 7. Bb5+ Nc6 8. Ne2 {Puis 0-0, f3 pour chasser le cavalier, Cbc3.})
+  (4... Qe7 {[%name 4...De7]} 5. Nc3 {Développement d'abord : Cxd5 menace.} dxe4 6. d3 exd3+ 7. Be3 {Énorme avance de développement : 0-0-0, Fxd3, Cf3.})
+  (4... c6 {[%name 4...c6]} 5. exd5 Bd6 6. d4 Ne7 7. Nf3 O-O 8. Bd3 {Pion de plus, mais retard de développement : 0-0, Cc3.})
+5. Bc4 {Batterie sur f7 : menace Fxf7+.}
+5... Qe7 {[%name Ligne principale] La meilleure défense : la dame protège f7 et vise e4.}
+  (5... Qf6 6. Nc3 Nd7 7. Nxe4 Qe7 8. d3 {Pion récupéré, développement normal.})
+  (5... Qd7 6. d3 Nc6 7. dxe4 {Pion récupéré ; Cf3, 0-0, Td1 contre la dame d7.})
+  (5... Nf6 6. Bxf7+ Ke7 7. d3 {Le roi noir ne peut plus roquer : Cc3, Fg5, Cge2.})
+  (5... Nh6 6. d3 {On ouvre le fou c1 contre le cavalier h6.} Qd7 7. dxe4 Nc6 8. Nf3)
+  (5... Be6 6. Bxe6 fxe6 7. Qxb7 {La dame rafle b7 et menace a8.} Qd5 8. Qc8+ Kf7 9. Qxc7+ {Les Blancs ont deux pions de plus.})
+6. Nc3 {On menace Cd5 et Cxe4.}
+6... Nf6
+  (6... c6 7. Nge2 Nf6 8. Ng3 {Le pion e4 va tomber : 0-0, d3.})
+  (6... Nc6 7. Nd5 Qe5 8. Ne2 {Puis 0-0 et Cec3 : très actif.})
+7. Nge2 {Le cavalier va en g3 pour attaquer e4 (et non 7.Cd5 ? Cxd5 !). L'ordi préfère le plus tranchant 7.d4 exd3+ 8.Fe3.}
+  (7. Nd5 Nxd5 8. Bxd5 c6 {Les Noirs sont nettement mieux.})
+7... c6 8. Ng3 Nbd7 9. O-O {Plan : Cgxe4, d4 et Te1 ; le roi noir est encore au centre.}

@@ -1,0 +1,48 @@
+[Event "Gambit Tennison"]
+[White "Répertoire"]
+
+{Gambit Tennison : 1.e4 d5 2.Cf3 (ou 1.Cf3 d5 2.e4). On donne le pion e4 pour attaquer f7 tout de suite avec Cg5 et Fc4.}
+1. e4 d5 2. Nf3 {[%name Gambit Tennison] On peut aussi y arriver par 1.Cf3 d5 2.e4. Si les Noirs prennent, 3.Cg5 attaque e4 et f7 en même temps.}
+2... dxe4
+  (2... Nf6 {[%name 2...Cf6] Les Noirs ne prennent pas e4.} 3. e5 {On gagne de l'espace avec tempo.} Nfd7
+    (3... Ne4 4. d3 Nc5 5. d4 Ne4 6. Bd3 {Le cavalier e4 est chassé une 3e fois : on a de l'avance de développement.})
+    4. d4 c5 5. c3 {Une Française avance où le fou c8 noir est souvent enfermé.} Nc6 6. Bd3 {Plan : 0-0, Te1, Ca3-c2 et attaque à l'aile roi.})
+  (2... Bg4 {[%name 2...Fg4]} 3. h3 {On pose la question au fou.} Bxf3
+    (3... Bh5 4. exd5 {Le pion d5 tombe : si 4...Dxd5, g4 puis Cc3 avec tempo.} Qxd5 5. g4 {On chasse d'abord le fou h5.} Bg6 6. Nc3 {Avec tempo sur la dame.} Qd6 7. d4 {Puis Fg2, 0-0 et Te1 : avance de développement.})
+    4. Qxf3 dxe4 5. Qxe4 {La paire de fous et le centre : c'est agréable pour les Blancs.} Nf6 6. Qxb7 {Le pion b7 tombe : la dame reviendra par Db3 ou Df3.} Nbd7 7. Nc3 {Puis d4 : un pion de plus et la paire de fous.})
+  (2... e6 {[%name 2...e6 (Française)]} 3. exd5 exd5 4. d4 Nf6 5. Bd3 {Structure symétrique : jeu simple, Fd3, 0-0, Te1, Fg5.})
+  (2... c6 {[%name 2...c6 (Caro-Kann)]} 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 {On chasse le fou avec h4-h5 comme dans la Caro-Kann classique.} h6 7. Ne5 {Le cavalier attaque le fou g6.} Bh7 8. Qh5 {Menace Dxf7#.} g6 9. Bc4 {Encore la menace sur f7.} e6 10. Qe2 {Menace Cxf7 ! puis Dxe6+ : les Noirs doivent être très précis.})
+3. Ng5 {Le cœur du gambit : le cavalier attaque e4 et vise f7 avec Fc4.}
+3... Nf6 {[%name 3...Cf6] Le coup le plus naturel : on défend e4.}
+  (3... e5 {[%name 3...e5] La meilleure défense selon l'ordi : les Noirs rendent le pion pour se développer.} 4. Nxe4 {On récupère le pion.} Nc6
+    (4... f5 5. Nec3 {Le cavalier recule sans perdre de temps : on visera e5 et la diagonale a2-g8 avec Fc4.} Nf6 6. d3 Bc5 7. Be2 {Puis 0-0, Fg5 ou f4 pour casser le centre noir.})
+    (4... Nf6 5. Nxf6+ Qxf6 6. Nc3 {Développement simple : Fc4, d3, 0-0.} c6 7. Bc4)
+    5. Bc4 {Le fou vise f7 et d5.} f5 6. Nec3 {Le centre noir est grand mais fragile : d3, 0-0, Te1 et f4.} Nf6 7. d3)
+  (3... Bf5 {[%name 3...Ff5] Les Noirs défendent e4.} 4. Nc3 {Deuxième attaquant sur e4.} Nf6 5. d3 {On ouvre la diagonale de Fc1 et on attaque e4 une 3e fois.} exd3 6. Qf3 {Double attaque sur le fou f5 et sur b7.} Qc8 7. Bxd3 Bxd3 8. Qxd3 {Avance de développement : Fd2/Fe3, 0-0-0 et attaque.})
+  (3... Qd5 {[%name 3...Dd5] La dame défend e4 mais s'expose.} 4. d3 {Attaque le pion e4.} Nf6
+    (4... exd3 5. Nc3 {Avec tempo sur la dame ! Le pion d3 ne tiendra pas.} Qe5+ 6. Be3 {Cavaliers actifs, fous ouverts : la compensation est énorme.})
+    (4... e5 5. Nc3 Qd7 6. dxe4 {On a récupéré le pion avec un jeu aisé.})
+    5. Nc3 {Tempo sur la dame.} Qd8 6. Be3 {Puis Dd2, 0-0-0 et Cgxe4.})
+  (3... h6 {[%name 3...h6]} 4. Nxe4 {Simple : on récupère le pion.} Nf6
+    (4... e5 5. Nbc3 {Puis Fc4/Fb5, d3 et 0-0.} Nf6 6. Bc4)
+    5. Nxf6+ exf6 6. d4 {Majorité centrale saine contre les pions doublés noirs : Fd3, 0-0, c4.})
+  (3... Nc6 {[%name 3...Cc6]} 4. Bc4 {Menace déjà Fxf7+.} e6 5. Nxe4 f5 6. Nec3 {Le pion e6 noir est faible : d3, 0-0, Te1 puis f4 ou d4.})
+  (3... e6 {[%name 3...e6]} 4. Nxe4 f5 5. Ng3 {Puis Fc4, 0-0, d4 : l'e6 noir est un point de mire.} Nf6 6. Bc4)
+  (3... c6 {[%name 3...c6]} 4. Bc4 e6 5. Nxe4 {Pion récupéré, position confortable.})
+4. Bc4 {Le meilleur coup de l'ordi. La pression sur f7 est déjà forte : beaucoup de coups noirs naturels perdent.}
+  (4. d3 {Le coup « piège » classique, mais l'ordi préfère 4.Fc4.} exd3
+    (4... Bg4 {Le meilleur coup des Noirs contre 4.d3.} 5. Be2 Bxe2 6. Qxe2 exd3 7. cxd3)
+    5. Bxd3 h6 6. Nxf7 Kxf7 7. Bg6+ {Échec à la découverte : la dame d1 attaque d8.} Kxg6 8. Qxd8 {Les Blancs gagnent la dame.})
+4... e6 {[%name Ligne principale] La seule bonne défense : elle bloque la diagonale du Fc4.}
+  (4... Bf5 5. Bxf7+ Kd7 6. Bb3 {Le roi noir est coincé au centre : Ce6, d3, Dg4+ sont dans l'air.} Qe8 7. d3)
+  (4... Nc6 5. Bxf7+ Kd7 6. Ne6 {La dame d8 est piégée !} Ne5 7. Nxd8 Kxd8 8. Bh5 {Le fou se met à l'abri (si ...Cxh5, Dxh5). Bilan : la dame contre un cavalier.})
+  (4... h6 5. Bxf7+ Kd7 6. Ne6 {Même motif : la dame est prise au piège.} Qe8 7. Bxe8+ {La dame tombe.})
+  (4... e5 5. Nxf7 {Fourchette dame-tour !} Qd4 6. Qe2 {On défend tout : le cavalier va prendre h8.} Bg4 7. Qf1)
+  (4... Bg4 5. Bxf7+ {Le roi noir perd le roque.} Kd7 6. f3 {On chasse le fou et on ouvre la colonne f.} exf3 7. gxf3 Bf5 8. Bb3)
+5. Nc3 {Deuxième attaquant sur e4 : on récupère le pion.}
+5... Be7
+  (5... b6 6. O-O Bb7 7. Re1 {Troisième attaquant sur e4.} h6 8. Ngxe4 Nxe4 9. Nxe4 {Pion récupéré. Plan : d4, Ff4, Dg4 ou De2 et Td1.} Be7 10. d4)
+  (5... Nc6 6. O-O {On défend e4 indirectement ; Te1 suivra.} Be7 7. Ngxe4 O-O 8. d3 {Développement achevé, position saine.})
+  (5... h6 6. Ngxe4 Nxe4 7. Nxe4 {Égalité matérielle avec un jeu de pièces aisé.} Be7 8. d4 O-O 9. O-O)
+  (5... a6 6. Ncxe4 {On reprend avec l'autre cavalier : le Cg5 reste actif.} Nc6 7. O-O)
+6. Ngxe4 O-O 7. O-O {Pion récupéré, développement harmonieux.} Nbd7 8. d4

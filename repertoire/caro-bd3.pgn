@@ -1,0 +1,31 @@
+[Event "Caro-Kann 3.Fd3"]
+[White "Répertoire"]
+
+{Caro-Kann avec 3.Fd3 : le fou défend e4. Si les Noirs ne prennent pas, e5 ! arrive dans de très bonnes conditions.}
+1. e4 c6 2. d4 d5 3. Bd3 {[%name Caro-Kann 3.Fd3]}
+3... dxe4 {[%name 3...dxe4] La réponse la plus logique.}
+  (3... Nf6 {[%name 3...Cf6] Naturel mais imprécis.} 4. e5 {Avec tempo.} Nfd7
+    (4... Ng8 5. c3 {Les Noirs ont perdu deux temps : Ce2, 0-0, f4.} e6 6. Ne2 c5 7. O-O Nc6 8. Nd2)
+    (4... Ng4 5. Nf3 {Puis h3 pour chasser le cavalier : c3, 0-0.} g6 6. h3 Nh6 7. O-O)
+    (4... Ne4 5. f3 {Le cavalier e4 n'a plus de case !} f5 6. Nh3 {Puis fxe4 : les Blancs gagnent une pièce contre des pions.})
+    5. e6 {Le gambit Fd3 : le pion e6 désorganise tout le camp noir.} fxe6
+      (5... Nf6 6. exf7+ Kxf7 7. Nf3 {Le roi noir ne roquera pas : 0-0, Te1, Ce5.})
+      (5... Nb6 6. exf7+ Kxf7 7. Nf3 {Même idée : Ce5+, 0-0, Te1.})
+    6. Qh5+ g6 7. Bxg6+ {La case f7 est vide : le roi noir n'a plus de défense.} hxg6 8. Qxg6# {Échec et mat !})
+  (3... e6 {[%name 3...e6]} 4. Nf3 dxe4 5. Bxe4 Nf6 6. Bd3 {Puis 0-0, c4, Cc3 : plus d'espace pour les Blancs.} c5 7. O-O)
+  (3... g6 {[%name 3...g6]} 4. e5 {On bloque le fou g7.} Bg7 5. Nf3 Bg4 6. c3 {Puis 0-0, Cbd2, h3 : structure Française avancée confortable.})
+  (3... e5 {[%name 3...e5]} 4. dxe5 dxe4 5. Bxe4 Qxd1+ 6. Kxd1 {Finale sans dames où le pion e5 blanc gêne les Noirs.} Bc5 7. Ke2 {Puis Cf3, Fe3 et Cbd2.})
+  (3... Qb6 {[%name 3...Db6]} 4. Nc3 {On défend d4 indirectement en développant.} dxe4 5. Nxe4 Bf5 6. Nf3 Bxe4 7. Bxe4 e6 8. O-O {La paire de fous.})
+  (3... Nd7 4. e5 {Le Cd7 bloque le fou c8 : énorme avantage d'espace.} g6 5. c3 Bg7 6. Nd2)
+  (3... Bg4 4. Qxg4 {Le fou g4 n'était pas défendu !})
+4. Bxe4
+4... Nf6 {Tempo sur le fou.}
+  (4... g6 5. Nf3 Bg7 6. O-O Nf6 7. Bd3 {Puis c3, Te1, Ff4 : jeu d'espace tranquille.})
+  (4... Nd7 5. Nf3 Ngf6 6. Bd3 {Puis 0-0, Te1, c4 : un plus léger.})
+  (4... Bf5 5. Bxf5 {On échange le bon fou noir.} Qa5+ {Le coup intermédiaire qui récupère la pièce.} 6. c3 Qxf5 7. Qb3 {Attaque b7 : les Blancs ont l'avance de développement (Cf3, 0-0, Te1).})
+5. Bf3 {La retraite sûre : le fou garde un œil sur d5 et l'aile dame.}
+  (5. Bd3 {L'option gambit.} Qxd4 6. Nf3 {Contre un pion : avance de développement, 0-0, Cc3, De2, Td1.} Qd6 7. O-O)
+5... Bf5
+  (5... e5 6. dxe5 Qxd1+ 7. Bxd1 Ng4 8. Nf3 {Le pion e5 est défendu : Ff4, Cc3, 0-0.})
+  (5... g6 6. Ne2 Bg7 7. O-O O-O 8. c3 {Puis Cd2, Te1 : position solide avec un léger avantage d'espace.})
+6. Ne2 {Puis Cg3 pour chasser le fou f5, 0-0 et c3.} e6 7. O-O {Les Blancs ont un jeu facile : Cg3, c3, Ff4 et Cd2-c4.} Bd6 8. Ng3 Bg6 9. c3

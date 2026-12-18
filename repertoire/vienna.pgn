@@ -1,0 +1,49 @@
+[Event "Partie viennoise"]
+[White "Répertoire"]
+
+{Partie viennoise : 1.e4 e5 2.Cc3. Contre 2...Cf6, le gambit de Vienne 3.f4 et l'attaque Paulsen 5.Df3.}
+1. e4 e5 2. Nc3 {[%name Viennoise]}
+2... Nf6 {[%name Gambit de Vienne]}
+  (2... Nc6 {[%name 2...Cc6]} 3. Bc4 {Le fou vise f7 ; f4 viendra plus tard.} Nf6
+    (3... Bc5 4. Qg4 {Menace Dxg7 : les Noirs doivent se tordre.} Kf8
+      (4... g6 5. Qf3 {Menace Dxf7# ! Les Noirs doivent encore se défendre.} Nf6 6. Nge2 d6 7. d3 {Puis Fg5, 0-0-0 ou h4-h5 : attaque directe.})
+      (4... Qf6 5. Nd5 {Attaque la dame et c7.} Qxf2+ 6. Kd1 {Le roi blanc est exposé mais la menace Dxg7 et Cxc7 est terrible.} Kf8 7. Nh3 Qd4 8. d3)
+      5. Qf3 {Le roi noir a perdu le roque.} Nf6 6. Nge2 d6 7. d3 {Puis Fg5, h3 et g4 : attaque sur l'aile roi.})
+    (3... Bb4 4. Nge2 Nf6 5. O-O O-O 6. d3 {Puis Fg5 et f4.})
+    4. d3 {Solide : on prépare f4.} Bc5
+      (4... Na5 5. Nge2 {On garde le fou : s'il est échangé, la structure dxc4 contrôle d5.} c6 6. O-O d5 7. exd5 cxd5 8. Bb5+ {Puis d4 : le pion d5 noir est isolé.})
+      (4... Bb4 5. Nf3 d6 6. O-O Bxc3 7. bxc3 {La paire de fous ; puis Te1, h3, d4.})
+      (4... Be7 5. f4 d6 6. Nf3 {Le gambit du roi refusé en mieux.})
+    5. f4 {Le gambit du roi avec Cc3 et Fc4 déjà sortis.} d6 6. Nf3 {Puis Ca4 pour éliminer le fou c5, ou f5 et attaque.} O-O 7. Na4)
+  (2... Bc5 {[%name 2...Fc5]} 3. Nf3 {Attaque e5.} d6
+    (3... Nc6 4. Nxe5 {Le truc de la fourchette : si ...Cxe5, 5.d4.} Nxe5 5. d4 Bd6 6. dxe5 Bxe5 7. Bd3 {La paire de fous et le centre.})
+    4. d4 exd4 5. Nxd4 Nf6 6. Bf4 {Puis Dd2 et 0-0-0 : attaque à la Sicilienne.})
+  (2... d6 {[%name 2...d6]} 3. d4 Nf6 4. Nf3 Nbd7 5. Bc4 Be7 6. O-O O-O 7. a4 {Philidor : jeu d'espace, Te1, h3 et Fa2.})
+3. f4 {Le gambit de Vienne.}
+3... d5 {[%name Ligne principale] La réponse principale : on rend coup pour coup au centre.}
+  (3... exf4 4. e5 {Le cavalier f6 n'a plus de bonne case.} Ng8
+    (4... Ng4 5. Qxg4 {Le cavalier g4 n'était pas défendu.})
+    (4... Nh5 5. Qxh5 {Encore une pièce gratuite.})
+    (4... Qe7 5. Qe2 Ng8 6. d4 {Énorme centre, f4 tombera.})
+    (4... Nc6 5. exf6 Qxf6 6. Nf3 {Une pièce contre deux pions : avantage blanc.})
+    5. Nf3 {Puis d4 et Fxf4 : grand centre.} d6 6. d4 dxe5 7. Qe2 Be7 8. Qxe5 Nf6 9. Bxf4 {Pion récupéré, développement supérieur.})
+  (3... d6 {[%name 3...d6]} 4. Nf3 Nc6 5. Bb5 {On cloue le Cc6 ; puis d3, 0-0 et f5.} Bd7 6. d3 Be7 7. O-O)
+  (3... Nc6 4. fxe5 Nxe5 5. d4 {Le cavalier e5 est chassé.} Ng6 6. e5 Ng8 7. Nf3 {Gros avantage d'espace.})
+  (3... Bc5 4. fxe5 Nxe4
+    (4... Ng4 5. Qxg4 {Le cavalier g4 n'était pas défendu.})
+    5. Nxe4 {Le cavalier e4 n'était pas défendu : une pièce de plus.} Bxg1 6. Rxg1 {Si 6...Dh4+ 7.Cg3. Puis d4 et Fe3 : les Blancs ont gagné une pièce contre un pion.})
+4. fxe5 Nxe4 5. Qf3 {[%name Attaque Paulsen] La dame attaque e4 et soutient f-file.}
+5... Nc6 {La réponse la plus naturelle et la meilleure.}
+  (5... f5 {[%name 5...f5]} 6. d3 {On chasse le cavalier.} Nxc3 7. bxc3 d4 8. g3 {Puis Fg2, Ce2 et 0-0 : le pion e5 est solide.})
+  (5... Nxc3 {[%name 5...Cxc3]} 6. bxc3 Be7 7. d4 O-O 8. Bd3 f6 9. Qh5 {Attaque sur h7 : Fxh7+ ou Ch3-f4.})
+  (5... Ng5 6. Qxd5 {Pion gagné et le cavalier g5 est mal placé.})
+  (5... Be6 6. Nxe4 dxe4 7. Qxe4 {Un pion de plus.})
+6. Bb5 {On cloue le cavalier c6 et on menace Cxe4.}
+  (6. Nxe4 Nd4 {Le piège à éviter : la dame est attaquée et c2 aussi.} 7. Qc3 dxe4 {Les Noirs sont mieux.})
+6... Nxc3 {[%name 5...Cc6 6.Fb5]}
+  (6... Bd7 7. Nxe4 dxe4 8. Qxe4 {Un pion de plus.} Qe7 9. Nf3 O-O-O 10. Bc4 {Pas 10.0-0 ?? Dc5+ qui gagne le fou b5. Le fou se replie et vise f7.})
+7. dxc3 {On reprend vers le centre : le fou c1 est libéré.}
+  (7. bxc3 Qh4+ 8. Qf2 Qxf2+ 9. Kxf2 {Moins bon : les Noirs sont mieux.})
+7... Qh4+ 8. g3 Qe4+ 9. Qxe4 dxe4 10. Ne2 {La finale est équilibrée mais agréable : Fe3 ou Ff4, 0-0-0, Td1 et le pion e5 gêne les Noirs.}
+  (10. Bf4 {Aussi bon : Ff4, 0-0-0 et Fxc6.})
+10... Bd7 11. Bxc6 {On abîme la structure noire.} bxc6 12. Be3 {Puis Cd4, 0-0-0 et Td1 : les pions doublés c et le pion e4 noirs sont des cibles.}

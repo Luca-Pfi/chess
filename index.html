@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Répertoire d'ouvertures — notkaa</title>
+  <meta name="description" content="Entraîneur d'ouvertures d'échecs : échiquier d'analyse avec Stockfish, exercices de mémoire, pièges et plans de jeu.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%99%9E%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vendor/chessground.base.css">
+  <link rel="stylesheet" href="vendor/chessground.brown.css">
+  <link rel="stylesheet" href="vendor/chessground.cburnett.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/"><span class="brand-icon">♞</span><span>Répertoire <b>notkaa</b></span></a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#/" data-route="home">Accueil</a>
+      <a href="#/ouvertures" data-route="ouvertures">Ouvertures</a>
+      <a href="#/entrainement" data-route="entrainement">Entraînement</a>
+      <a href="#/analyse" data-route="analyse">Analyse</a>
+      <a href="#/parties" data-route="parties">Mes parties</a>
+    </nav>
+  </header>
+  <main id="app" class="app"><p class="loading">Chargement…</p></main>
+  <footer class="footer">
+    <span>Échiquier : <a href="https://github.com/lichess-org/chessground" target="_blank" rel="noopener">chessground</a> · Règles : <a href="https://github.com/jhlywa/chess.js" target="_blank" rel="noopener">chess.js</a> · Moteur : <a href="https://github.com/nmrugg/stockfish.js" target="_blank" rel="noopener">Stockfish.js</a></span>
+    <span class="footer-notation">Notation : <button class="link" id="notation-toggle"></button></span>
+  </footer>
+  <noscript><p class="loading">Ce site a besoin de JavaScript.</p></noscript>
+  <script src="data/repertoire.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
