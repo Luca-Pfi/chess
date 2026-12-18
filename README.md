@@ -3,6 +3,8 @@
 Un site pour **apprendre et réviser mon répertoire d'ouvertures aux échecs** (pseudo chess.com : `notkaa`).
 C'est un site statique hébergé sur GitHub Pages : pas de compte, pas de serveur. La progression est enregistrée dans le navigateur.
 
+👉 **Le site : <https://luca-pfi.github.io/chess/>**
+
 ## Le répertoire
 
 | Couleur | Ouverture | Coups |
