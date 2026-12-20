@@ -7,7 +7,8 @@
   "scripts": {
     "build": "node tools/build.mjs",
     "check": "node tools/build.mjs --no-engine",
-    "vendor": "node tools/vendor.mjs"
+    "vendor": "node tools/vendor.mjs",
+    "traps": "node tools/trap-miner.mjs"
   },
   "devDependencies": {
     "chess.js": "1.4.0",

@@ -31,22 +31,41 @@
   (3... Nc6 {[%name 3...Cc6]} 4. Bc4 {Menace déjà Fxf7+.} e6 5. Nxe4 f5 6. Nec3 {Le pion e6 noir est faible : d3, 0-0, Te1 puis f4 ou d4.})
   (3... e6 {[%name 3...e6]} 4. Nxe4 f5 5. Ng3 {Puis Fc4, 0-0, d4 : l'e6 noir est un point de mire.} Nf6 6. Bc4)
   (3... c6 {[%name 3...c6]} 4. Bc4 e6 5. Nxe4 {Pion récupéré, position confortable.})
-4. Bc4 {Le meilleur coup de l'ordi. La pression sur f7 est déjà forte : beaucoup de coups noirs naturels perdent.}
-  (4. d3 {Ton coup le plus fréquent dans tes parties. C'est le coup « piège » classique, mais l'ordi préfère 4.Fc4 (-0,5 au lieu de -1,3).} exd3
-    (4... Bg4 {Le meilleur coup des Noirs contre 4.d3.} 5. Be2 Bxe2 6. Qxe2 exd3 7. cxd3)
-    5. Bxd3 h6
-      (5... Nc6 6. O-O {Le développement d'abord.} Bg4 7. f3 {On chasse le fou : Cc3, Te1 et l'activité compense le pion.})
-    6. Nxf7 Kxf7 7. Bg6+ {Échec à la découverte : la dame d1 attaque d8.} Kxg6 8. Qxd8 {Les Blancs gagnent la dame.})
-4... e6 {[%name Ligne principale] La seule bonne défense : elle bloque la diagonale du Fc4.}
+4. d3 {[%name Ligne du piège : 4.d3] Ton coup : on ouvre la diagonale du fou c1 et on attaque e4 une deuxième fois. Le but : après 4...exd3 5.Fxd3, le coup naturel 5...h6 ?? perd la dame (6.Cxf7 ! et 7.Fg6+ !). L'ordi préfère 4.Fc4 (-0,5 au lieu de -1,4), mais 4.d3 tend beaucoup plus de pièges.}
+  (4. Bc4 {Le choix de l'ordi (-0,5) : la pression sur f7 est immédiate. Moins piégeux que 4.d3 mais à connaître.} e6 {La seule bonne défense : elle bloque la diagonale du Fc4.}
   (4... Bf5 5. Bxf7+ Kd7 6. Bb3 {Le roi noir est coincé au centre : Ce6, d3, Dg4+ sont dans l'air.} Qe8 7. d3)
   (4... Nc6 5. Bxf7+ Kd7 6. Ne6 {La dame d8 est piégée !} Ne5 7. Nxd8 Kxd8 8. Bh5 {Le fou se met à l'abri (si ...Cxh5, Dxh5). Bilan : la dame contre un cavalier.})
   (4... h6 5. Bxf7+ Kd7 6. Ne6 {Même motif : la dame est prise au piège.} Qe8 7. Bxe8+ {La dame tombe.})
   (4... e5 5. Nxf7 {Fourchette dame-tour !} Qd4 6. Qe2 {On défend tout : le cavalier va prendre h8.} Bg4 7. Qf1)
   (4... Bg4 5. Bxf7+ {Le roi noir perd le roque.} Kd7 6. f3 {On chasse le fou et on ouvre la colonne f.} exf3 7. gxf3 Bf5 8. Bb3)
-5. Nc3 {Deuxième attaquant sur e4 : on récupère le pion.}
-5... Be7
+    5. Nc3 {Deuxième attaquant sur e4 : on récupère le pion.} Be7
   (5... b6 6. O-O Bb7 7. Re1 {Troisième attaquant sur e4.} h6 8. Ngxe4 Nxe4 9. Nxe4 {Pion récupéré. Plan : d4, Ff4, Dg4 ou De2 et Td1.} Be7 10. d4)
   (5... Nc6 6. O-O {On défend e4 indirectement ; Te1 suivra.} Be7 7. Ngxe4 O-O 8. d3 {Développement achevé, position saine.})
   (5... h6 6. Ngxe4 Nxe4 7. Nxe4 {Égalité matérielle avec un jeu de pièces aisé.} Be7 8. d4 O-O 9. O-O)
   (5... a6 6. Ncxe4 {On reprend avec l'autre cavalier : le Cg5 reste actif.} Nc6 7. O-O)
-6. Ngxe4 O-O 7. O-O {Pion récupéré, développement harmonieux.} Nbd7 8. d4
+    6. Ngxe4 O-O 7. O-O {Pion récupéré, développement harmonieux.} Nbd7 8. d4)
+4... exd3 {La prise naturelle.}
+  (4... Bg4 {Le meilleur coup des Noirs : le fou gêne la dame d1.} 5. Qd2 {Le plus précis : la dame protège d3 et peut aller en f4.} exd3 6. Bxd3 e6 7. f3 {On chasse le fou : Cc3, 0-0 et Te1.} Bh5 8. Qe2 {Puis Cc3, Fd2 et 0-0-0 : les pièces blanches sont très actives.})
+  (4... Bf5 5. Nc3 {On transpose dans la ligne 3...Ff5 : d3 a déjà été joué.} exd3 6. Qf3 {Double attaque sur le fou f5 et sur b7.} Qc8 7. Bxd3 Bxd3 8. Qxd3 {Avance de développement : Fe3, 0-0-0.})
+  (4... e5 5. Nxe4 {Pion récupéré : Fe2, 0-0, Cbd2.} Be7 6. Be2 Be6 7. O-O)
+  (4... Nc6 5. Nxe4 {Pion récupéré.} e5 6. Be2 Be6 7. O-O)
+  (4... e6 5. Nxe4 {Pion récupéré, position saine.} Nc6 6. Be2)
+  (4... h6 5. Nxe4 {Pas 5.Cxf7 ? qui ne marche pas ici : on reprend simplement e4.} Nc6 6. Be2 e5 7. O-O)
+  (4... e3 5. Bxe3 {Le pion rendu ouvre nos lignes : Cc3, Dd2 et 0-0-0.} e5 6. Nc3 Nc6 7. Be2)
+  (4... Qd5 5. Nc3 {Tempo sur la dame.} Qd8 6. Be3 {Puis Dd2, 0-0-0 et Cgxe4.})
+5. Bxd3 {Le fou vise h7 et g6 : le piège est tendu.}
+5... h6 {[%name Le piège de la dame] Le coup « naturel » qui chasse le cavalier… et perd la dame.}
+  (5... Nc6 {La meilleure défense : le cavalier c6 protège la dame d8, le piège ne marche plus.} 6. O-O h6 7. Nf3 {On recule calmement : Cbd2, Te1, Cc4.} e5 8. Nbd2 Bd6 9. a3 {On empêche ...Cb4 (et pas 9.Cc4 ? e4 !) : puis Te1 et Cc4. L'activité des pièces compense le pion.})
+  (5... e6 6. O-O {Puis Cc3, Te1 et Ff4 : jeu actif contre le pion.}
+    (6. Nxf7 {Tu l'as joué 3 fois (3 victoires), mais ici le sacrifice est faux : 6...Rxf7 ! et 7.Fg6+ est repris par ...hxg6 (le pion h7 est encore là).})
+    Nc6 7. Nc3 Be7 8. Re1)
+  (5... Nbd7 6. O-O Ne5 7. Bb5+ {On garde le fou actif.} Bd7 8. Qe2)
+  (5... e5 6. Bb5+ {! Le fou force une pièce à bloquer, puis revient en c4 : Cxf7 devient une fourchette.} Bd7 7. Bc4 {Double menace Cxf7 et Fxf7+.} Bc5 8. Nxf7 {Le cavalier attaque la dame et la tour h8.} Qe7 9. Nxh8 {Une tour de plus.})
+  (5... g6 6. Nxf7 {! Le pion f7 n'est plus assez défendu.} Qd5 7. Nxh8 {Une tour de plus (si 6...Rxf7 ?, 7.Fxg6+ ! hxg6 8.Dxd8).})
+  (5... c6 6. Nxf7 {! Même motif : si 6...Rxf7, 7.Fg6+ et la dame tombe ou la tour h8 aussi.} Qa5+ 7. Bd2 Qd5 8. Nxh8)
+  (5... Bg4 6. f3 {On chasse le fou : Cc3, De2 et Fe3.} Bd7 7. Qe2 e6 8. Nc3)
+  (5... Bd7 6. Nc3 e6 7. O-O Nc6 8. Re1 {Puis Cge4 : le pion est récupéré ou l'attaque arrive.})
+6. Nxf7 {! Le sacrifice : si 6...Rxf7, 7.Fg6+ !! et la dame d8 tombe.}
+6... Kxf7
+  (6... Qxd3 7. Qxd3 Kxf7 8. Be3 {Une pièce de plus.})
+7. Bg6+ {!! Échec à la découverte : la dame d1 attaque la dame d8.} Kxg6 8. Qxd8 {Les Blancs gagnent la dame contre deux pièces mineures.}

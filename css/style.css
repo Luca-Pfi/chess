@@ -108,8 +108,21 @@ textarea { width: 100%; min-height: 5rem; resize: vertical; font-family: ui-mono
 .mode-card p { margin: 0; color: var(--muted); font-size: .92rem; }
 
 /* ---------- mise en page échiquier ---------- */
-.board-layout { display: grid; grid-template-columns: minmax(280px, 600px) minmax(300px, 1fr); gap: 1.4rem; align-items: start; }
-@media (max-width: 900px) { .board-layout { grid-template-columns: 1fr; } }
+/* L'échiquier tient dans la hauteur de l'écran : --chrome = hauteur occupée par la barre du haut,
+   les titres et les boutons autour de l'échiquier ; --board-scale = réglage − / + du pied de page. */
+:root { --board-scale: 1; }
+.board-layout { --chrome: 255px; --board-max: max(260px, calc((100vh - var(--chrome)) * var(--board-scale)));
+  display: grid; grid-template-columns: minmax(240px, min(calc(620px * var(--board-scale)), var(--board-max))) minmax(300px, 1fr); gap: 1.4rem; align-items: start; }
+@supports (height: 100dvh) { .board-layout { --board-max: max(260px, calc((100dvh - var(--chrome)) * var(--board-scale))); } }
+.board-layout.train { --chrome: 215px; }
+.board-layout.analysis { --chrome: 200px; }
+@media (max-width: 900px) {
+  .board-layout { grid-template-columns: 1fr; }
+  .board-layout .board-col { width: min(100%, var(--board-max) + 30px); margin: 0 auto; }
+}
+.board-size { display: inline-flex; align-items: center; gap: .3rem; }
+.board-size button { background: var(--panel-2); border: 1px solid var(--line); color: var(--text); border-radius: 6px; width: 1.7rem; height: 1.5rem; line-height: 1; cursor: pointer; }
+.board-size button:hover { border-color: var(--accent); }
 .board-col { position: relative; }
 .board-wrap { display: flex; gap: .5rem; }
 .board { width: 100%; aspect-ratio: 1 / 1; }

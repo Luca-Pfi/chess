@@ -2,7 +2,7 @@
 const KEY = 'notkaa-openings-v1';
 const GAMES_KEY = 'notkaa-games-v1';
 
-const DEFAULT = { settings: { notation: 'fr', comments: true, autoNext: false }, lines: {}, positions: {}, puzzles: {}, cards: {}, engine: {}, log: [] };
+const DEFAULT = { settings: { notation: 'fr', comments: true, autoNext: false, boardScale: 1 }, lines: {}, positions: {}, puzzles: {}, cards: {}, engine: {}, log: [] };
 let state = load();
 
 function load() {

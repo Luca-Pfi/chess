@@ -4,7 +4,7 @@
 {Caro-Kann avec 3.Fd3 : le fou défend e4. Si les Noirs ne prennent pas, e5 ! arrive dans de très bonnes conditions.}
 1. e4 c6 2. d4 d5 3. Bd3 {[%name Caro-Kann 3.Fd3]}
 3... dxe4 {[%name 3...dxe4] La réponse la plus logique.}
-  (3... Nf6 {[%name 3...Cf6] Naturel mais imprécis.} 4. e5 {Avec tempo.} Nfd7
+  (3... Nf6 {[%name Le piège principal : 3...Cf6 ?!] Naturel mais imprécis : 4.e5 ! et les Noirs ont déjà des problèmes.} 4. e5 {Avec tempo.} Nfd7
     (4... Ng8 5. c3 {Les Noirs ont perdu deux temps : Ce2, 0-0, f4.} e6 6. Ne2 c5 7. O-O Nc6 8. Nd2)
     (4... Ng4 5. Nf3 {Puis h3 pour chasser le cavalier : c3, 0-0.} g6 6. h3 Nh6 7. O-O)
     (4... Ne4 5. f3 {Le cavalier e4 n'a plus de case !} f5 6. Nh3 {Puis fxe4 : les Blancs gagnent une pièce contre des pions.})
@@ -32,8 +32,6 @@
 5... Bf5
   (5... e5 6. dxe5 Qxd1+ 7. Bxd1 Ng4 8. Nf3 {Le pion e5 est défendu : Ff4, Cc3, 0-0.})
   (5... g6 6. Ne2 Bg7 7. O-O O-O 8. c3 {Puis Cd2, Te1 : position solide avec un léger avantage d'espace.})
-6. g4 {Ton coup, et le premier choix de l'ordi : on chasse le fou avec gain de temps.}
-  (6. Ne2 {Plus calme : Cg3 pour chasser le fou f5, 0-0 et c3.} e6 7. O-O {Jeu facile : Cg3, c3, Ff4 et Cd2-c4.} Bd6 8. Ng3 Bg6 9. c3)
-6... Bg6
-  (6... Be6 7. g5 Nd5 8. Ne2 {Puis c4 et Cbc3 : le fou e6 bloque le pion e7.})
-7. h4 {Menace h5 et le fou g6 est piégé.} h5 8. g5 Nd5 9. Ne2 {Puis Cbc3 et Cf4 : beaucoup d'espace à l'aile roi.} e5 10. dxe5 {On prend : si 10...Cd7, 11.Fxd5 cxd5 12.Dxd5.}
+6. Ne2 {La ligne solide : Cg3 pour chasser le fou f5, 0-0 et c3. Jeu simple, pion d4 fort.}
+  (6. g4 {Plus tranchant (ton coup habituel, et le premier choix de l'ordi) : on chasse le fou avec gain de temps.} Bg6 7. h4 {Menace h5 et le fou g6 est piégé.} h5 8. g5 Nd5 9. Ne2 e5 10. dxe5 {Si 10...Cd7, 11.Fxd5 cxd5 12.Dxd5.})
+6... e6 7. O-O {Jeu facile : Cg3, c3, Ff4 et Cd2-c4.} Bd6 8. Ng3 Bg6 9. c3 {Puis Te1, Ff4 ou Cd2 : un léger avantage d'espace, sans risque.}

@@ -9,13 +9,18 @@
     (3... Nb4 4. Nf3 d6 5. c3 Na6 6. Bb5+ {Le cavalier a6 est ridicule.})
     (3... Na5 4. Nf3 a6 5. a3 {Puis b4 : le cavalier a5 n'a plus de case.})
     4. f4 Ng6 5. Nc3 d6 6. Nf3 {Gros avantage d'espace : Fd3, 0-0, puis e5 ou f5.})
-  (2... e6 {[%name 2...e6]} 3. d5 {On gagne de l'espace : le pion d5 gêne tout le développement noir.} exd5 4. exd5 d6 5. Nc3 Nf6 6. Nf3 Be7 7. Bb5+ {Puis 0-0, Te1 : le roi noir est gêné sur la colonne e.})
+  (2... e6 {[%name 2...e6]} 3. d5 {On gagne de l'espace : le pion d5 gêne tout le développement noir.} exd5 4. exd5 d6 5. Nc3 Nf6 6. Nf3 Be7 7. Bb5+ {Puis 0-0, Te1 : le roi noir est gêne sur la colonne e.} Nbd7
+    (7... Nc6 {[%name Piège : 7...Cc6 ?]} 8. dxc6 {Une pièce de plus : le pion d5 prend le cavalier.})
+    (7... Bd7 8. Bxd7+ Nbxd7 9. O-O O-O 10. Re1)
+    8. a4 O-O 9. O-O {Puis Te1, h3 et Ff4 : le pion d5 bloque tout le jeu noir.})
   (2... d6 {[%name 2...d6]} 3. dxc5 {On ouvre le jeu.} Qa5+
     (3... dxc5 4. Qxd8+ Kxd8 5. Nc3 {Le roi noir ne peut plus roquer : Ff4, 0-0-0 et les tours arrivent sur la colonne d.} e6 6. Bf4)
     4. Nc3 Qxc5 5. Be3 {Avec tempo sur la dame : Cf3, Fd3/Fe2 et 0-0, avance de développement.} Qa5 6. Nf3)
 3. c3 {Le gambit.}
 3... dxc3 {[%name Morra accepté]}
-  (3... Nf6 {[%name 3...Cf6 (Alapin inversée)]} 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 {Le cavalier d5 est chassé : Fb3, 0-0, cxd4.} Nb6 7. Bb3 d6 8. exd6 Qxd6 9. O-O)
+  (3... Nf6 {[%name 3...Cf6 (Alapin inversée)]} 4. e5 Nd5
+    (4... Ng4 {[%name Piège : 4...Cg4 ?]} 5. Qxg4 {Le cavalier g4 n'était pas défendu.} dxc3 6. Nxc3)
+    5. Nf3 Nc6 6. Bc4 {Le cavalier d5 est chassé : Fb3, 0-0, cxd4.} Nb6 7. Bb3 d6 8. exd6 Qxd6 9. O-O)
   (3... d5 {[%name 3...d5]} 4. exd5 Qxd5 5. cxd4 {Structure Alapin : pion d4 isolé mais beaucoup d'activité.} Nc6 6. Nf3 Bg4 7. Be2 e6 8. Nc3 {Puis 0-0, Fe3, Db3/Tc1.})
   (3... d3 {[%name 3...d3]} 4. Bxd3 Nc6 5. c4 {Structure Maroczy : on contrôle d5. Cc3, Cge2, 0-0, f4.})
   (3... g6 {[%name 3...g6]} 4. cxd4 d5 5. e5 {Un centre e5/d4 classique contre le dragon : Cc3, Fb5+, Cf3.})
@@ -38,7 +43,9 @@
     7. O-O Nge7 8. Bg5 {Le coup thématique contre ...Cge7 : le cavalier e7 est cloué.} h6 9. Be3 b5 10. Bb3 {Puis Tc1, Cd4 et f4.})
   (5... g6 {[%name 5...g6]} 6. Bc4 Bg7 7. e5 {Le fou g7 est bloqué.} Nh6 8. O-O O-O 9. Bf4 {Puis De2, Tad1, Tfe1 : grosse pression.})
   (5... a6 6. Bc4 e6 7. O-O Nge7 8. Bg5 {Même schéma qu'avec 5...e6.})
-  (5... e5 {[%name 5...e5]} 6. Bc4 {Vise f7.} Bb4 7. Ng5 {Menace Fxf7+ et Dh5.} Nh6 8. O-O O-O 9. Qh5 {Attaque directe : f4, Cd5.})
+  (5... e5 {[%name 5...e5]} 6. Bc4 {Vise f7.} Bb4 7. Ng5 {Menace Fxf7+ et Dh5.} Nh6
+    (7... Qf6 {[%name Piège : 7...Df6 ?]} 8. Nxf7 {La tour h8 est attaquée.} d6 9. Nxh8)
+    8. O-O O-O 9. Qh5 {Attaque directe : f4, Cd5.})
 6. Bc4 {Vise e6 et f7.}
   (6. Bb5 {Ton coup habituel : jouable, mais 6.Fc4 reste le plus précis.})
 6... e6
@@ -46,7 +53,9 @@
     (7... dxe5 8. Qxd8+ Nxd8 9. Nb5 {Menace Cc7+ ! Les Blancs récupèrent leur pion avec une position excellente.} Rb8 10. Nxe5)
     8. exd6 exd6 9. O-O Be7 10. h3 Nge5 11. Nxe5 Nxe5 12. Bb5+ {Fou actif et avance de développement.})
   (6... a6 7. O-O Nf6 8. Bf4 {Cible le pion d6 ; puis De2, Tad1, Tfe1 et e5.} Bg4 9. h3 Bxf3 10. Qxf3)
-  (6... g6 7. Qb3 {La dame vise f7 et b7.} e6 8. O-O Bg7 9. Bf4 {Puis Tad1 : le pion d6 est attaqué.})
+  (6... g6 7. Qb3 {La dame vise f7 et b7.} e6 {La seule bonne défense.}
+    (7... Nf6 {[%name Piège : 7...Cf6 ?]} 8. Bxf7+ {Le roi noir est délogé.} Kd7 9. e5 {! Les Blancs ont gagné un pion et le roi noir est au centre.})
+    (7... Na5 {[%name Piège : 7...Ca5 ?] On attaque la dame...} 8. Bxf7+ Kd7 9. Qe6+ {Le roi noir est en perdition.}) 8. O-O Bg7 9. Bf4 {Puis Tad1 : le pion d6 est attaqué.})
   (6... Bg4 7. Bxf7+ Kxf7 8. Ng5+ Ke8 9. Qxg4 {Pion récupéré et roi noir sans roque.})
 7. O-O
 7... Nf6

@@ -6,7 +6,9 @@
 2... d5
   (2... c5 {[%name 2...c5]} 3. Nf3 Nc6 4. d4 cxd4 5. Nxd4 {Une Sicilienne avec le bloc Maroczy (c4/e4) : Cc3, Fe2, 0-0, Fe3.})
   (2... e5 {[%name 2...e5]} 3. Nf3 Nc6 4. d4 exd4 5. Nxd4 {Les Noirs ont perdu un temps avec ...e6-e5.})
-  (2... Nf6 3. e5 Ng8 4. d4 {Un énorme centre.})
+  (2... Nf6 3. e5 Ng8
+    (3... d5 {[%name Piège : 3...d5 ?]} 4. exf6 {Une pièce gagnée : le cavalier f6 n'avait plus de case.} Qxf6 5. d4)
+    4. d4 {Un énorme centre.})
   (2... b6 3. d4 Bb7 4. Nc3 {Centre idéal : Fd3, Cf3, 0-0.})
 3. cxd5 exd5
   (3... Qxd5 4. exd5 {La dame noire est prise par le pion e4 !})
@@ -14,12 +16,17 @@
 4... dxe4 {[%name 4...dxe4 (accepté)]}
   (4... Nf6 {[%name 4...Cf6]} 5. e5 {On chasse le cavalier.} Ne4
     (5... Nfd7 6. Qxd5 {Le pion d5 n'est plus défendu par la dame.})
-    6. d4 c5 7. Bb5+ Nc6 8. Ne2 {Puis 0-0, f3 pour chasser le cavalier, Cbc3.})
+    6. d4 c5 7. Bb5+ Nc6
+      (7... Qd7 {[%name Piège : 7...Dd7 ??]} 8. Bxd7+ Nxd7 9. Qxd5 {La dame contre un fou.})
+    8. Ne2 {Puis 0-0, f3 pour chasser le cavalier, Cbc3.})
   (4... Qe7 {[%name 4...De7]} 5. Nc3 {Développement d'abord : Cxd5 menace.} dxe4 6. d3 exd3+ 7. Be3 {Énorme avance de développement : 0-0-0, Fxd3, Cf3.})
   (4... c6 {[%name 4...c6]} 5. exd5 Bd6 6. d4 Ne7 7. Nf3 O-O 8. Bd3 {Pion de plus, mais retard de développement : 0-0, Cc3.})
 5. Bc4 {Batterie sur f7 : menace Fxf7+.}
 5... Qe7 {[%name Ligne principale] La meilleure défense : la dame protège f7 et vise e4.}
-  (5... Qf6 6. Nc3 Nd7 7. Nxe4 Qe7 8. d3 {Pion récupéré, développement normal.})
+  (5... Qf6 {La réponse la plus fréquente contre toi.} 6. Nc3 Nd7 7. Nxe4 {Avec tempo sur la dame f6.} Qe7
+    (7... Qb6 {[%name Piège : 7...Db6 ?] On propose l'échange des dames...} 8. Bxf7+ Kd8 9. Bxg8 {Une pièce de plus.})
+    (7... Nc5 {[%name Piège : 7...Cc5 ?] Le cavalier attaque la dame b3...} 8. Nxf6+ {...mais la dame f6 tombe la première.} Nxf6 9. Bxf7+)
+    8. d3 {Pion récupéré, développement normal : Cf3, 0-0, Te1 contre la dame e7.})
   (5... Qd7 6. d3 Nc6 7. dxe4 {Pion récupéré ; Cf3, 0-0, Td1 contre la dame d7.})
   (5... Nf6 6. Bxf7+ Ke7 7. d3 {Le roi noir ne peut plus roquer : Cc3, Fg5, Cge2.})
   (5... Nh6 6. d3 {On ouvre le fou c1 contre le cavalier h6.} Qd7 7. dxe4 Nc6 8. Nf3)
@@ -28,6 +35,7 @@
 6... Nf6
   (6... c6 7. Nge2 Nf6 8. Ng3 {Le pion e4 va tomber : 0-0, d3.})
   (6... Nc6 7. Nd5 Qe5 8. Ne2 {Puis 0-0 et Cec3 : très actif.})
-7. Nge2 {Le cavalier va en g3 pour attaquer e4 (et non 7.Cd5 ? Cxd5 !). L'ordi préfère le plus tranchant 7.d4 exd3+ 8.Fe3.}
+7. Nge2 {Le cavalier va en g3 pour attaquer e4 (et non 7.Cd5 ? Cxd5 !).}
+  (7. d4 {Le choix de l'ordi, plus tranchant : on ouvre encore des lignes contre le roi noir.} exd3+ 8. Be3 d2+ 9. Kf1 {Le roi blanc perd le roque mais toutes les pièces blanches vont attaquer : Cf3, Fxd2, Te1.})
   (7. Nd5 Nxd5 8. Bxd5 c6 {Les Noirs sont nettement mieux.})
 7... c6 8. Ng3 Nbd7 9. O-O {Plan : Cgxe4, d4 et Te1 ; le roi noir est encore au centre.}

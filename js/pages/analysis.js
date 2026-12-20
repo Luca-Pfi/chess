@@ -12,7 +12,7 @@ export function destroy() { alive++; board?.destroy(); board = null; engine.stop
 export function render(app, { params }) {
   const token = ++alive;
   app.innerHTML = `
-  <div class="board-layout">
+  <div class="board-layout analysis">
     <div class="board-col">
       <div class="board-wrap"><div class="evalbar" id="evalbar"><div class="fill" style="height:50%"></div><div class="val" id="evalval"></div></div><div class="board" id="board"></div></div>
       <div class="board-tools">

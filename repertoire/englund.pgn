@@ -44,9 +44,17 @@
   (5. Qd2 Qxb2 6. Qc3 Bb4 {La dame blanche est clouée.} 7. Qxb4 Nxb4 {Les Noirs gagnent du matériel.})
 5... Qxb2 {[%name 5...Dxb2]}
 6. Bc3 {[%name Le piège de l'Englund] La faute la plus fréquente.}
-  (6. Nc3 {[%name 6.Cc3 (la bonne défense)] La réfutation : les Blancs développent et piègent la dame.} Bb4 7. Rb1 Qa3
-    (7... Qxc3 {Tu joues souvent ce sacrifice de dame : la dame contre deux pièces, Stockfish le juge moins bon que 7...Da3.} 8. Bxc3 Bxc3+ 9. Nd2)
-    8. Rb3 Qa5 9. a3 Bxc3 10. Bxc3 Qc5 {Les Noirs ont récupéré du matériel : ...Cge7, ...0-0.})
+  (6. Nc3 {[%name 6.Cc3 (la bonne défense)] La bonne défense : les Blancs développent et menacent de piéger la dame.} Bb4 7. Rb1 {La tour attaque la dame.}
+    Qxc3 {[%name Ton sacrifice : 7...Dxc3 !?] Ton coup : on donne la dame contre deux pièces et un pion, et on garde l'initiative. Douteux pour l'ordi (+2,6), mais très piégeux.}
+      (7... Qa3 {Le choix de l'ordi (+1,9) : la dame se replie et menace ...Fxc3.} 8. Rb3 Qa5 9. a3 Bxc3 10. Bxc3 Qc5 {Les Noirs ont récupéré du matériel : ...Cge7, ...0-0.})
+    8. Bxc3 Bxc3+ {Échec : où les Blancs vont-ils interposer ?}
+    9. Nd2 {La seule bonne défense.}
+      (9. Qd2 {[%name Le piège : 9.Dd2 ??] L'interposition naturelle... qui perd la dame !} Bxd2+ 10. Nxd2 Nxe5 {Les Noirs ont une pièce de plus : la partie est gagnée.})
+    9... Bxe5 {Le pion e5 revient : deux pièces et un pion pour la dame, et une position solide.}
+    10. e3
+      (10. g3 Nf6 11. Bg2 O-O 12. O-O Bd4 {Le fou d4 est un roc : ...Fb6, ...d6, ...Te8 et les cavaliers vont en e5/g4.})
+      (10. Nf3 Bc3+ {! On profite du clouage : le cavalier doit revenir.} 11. Nd2 Nf6 12. Rb3 Bb4 {Les pièces noires restent actives : ...d5, ...0-0.})
+    10... Nf6 11. Bd3 d5 {On prend le centre : ...0-0, ...Fd6, ...Te8. Garde tes pièces protégées : la dame adverse cherche les pièces non défendues.} 12. O-O O-O)
 6... Bb4 {Le clou décisif.}
 7. Qd2
   (7. Bxb4 Nxb4 {Menace ...Dxa1 et ...Cxc2+.} 8. Na3 Qxa3 {Les Noirs ont une pièce de plus.})

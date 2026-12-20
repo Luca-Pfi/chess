@@ -4,19 +4,38 @@
 {Gambit Jaenisch (Schliemann) : 1.e4 e5 2.Cf3 Cc6 3.Fb5 f5 !.}
 1. e4 e5 2. Nf3 Nc6 3. Bb5 f5 {[%name Jaenisch]}
 4. Nc3 {[%name 4.Cc3 (ligne principale)] La réponse la plus forte.}
-  (4. d3 {[%name 4.d3]} fxe4 5. dxe4 Nf6 6. O-O
+  (4. d3 {[%name 4.d3]} fxe4 5. dxe4
+    (5. O-O {[%name Piège : 5.0-0 ?]} exf3 {Le pion prend le cavalier f3.} 6. Qxf3 Nf6 {Une pièce de plus.})
+    5... Nf6 6. O-O
     (6. Nc3 Bb4 7. Bd2 d6 {Puis ...0-0 et ...De8-g6 : colonne f ouverte.} 8. Qe2 O-O)
-    6... Bc5 {Le fou vise f2 : ...d6, ...0-0 et pression sur la colonne f.} 7. Nc3 d6 8. Bg5 O-O {Les Noirs sont bien développés.})
+    6... Bc5 {Le fou vise f2 : ...d6, ...0-0 et pression sur la colonne f.} 7. Nc3
+      (7. Bxc6 bxc6 {! On reprend vers le centre.} 8. Nxe5 O-O {Les Noirs ont une avance de développement : ...d6, ...Fa6 et Fxf2+ arrive parfois.} 9. Nc3 d6)
+    7... d6 8. Bg5 O-O {Les Noirs sont bien développés : la colonne f est à eux.})
   (4. d4 {[%name 4.d4]} fxe4 5. Nxe5 Nxe5 6. dxe5 c6 {Le fou b5 est attaqué.} 7. Nc3 cxb5 8. Nxe4 d5 9. exd6 Nf6 {Les Noirs ont une pièce de plus contre des pions : ...Fxd6, ...0-0.})
-  (4. exf5 {[%name 4.exf5]} e4 {Chasse le cavalier.} 5. Qe2 Qe7 6. Bxc6 dxc6 7. Nd4 Qe5 {Le pion f5 va tomber et les Noirs ont la paire de fous.})
-  (4. Bxc6 {[%name 4.Fxc6]} dxc6 5. Nxe5 Qd4 {Double attaque e5 et e4.} 6. Nf3 Qxe4+ 7. Qe2 Qxe2+ 8. Kxe2 {Finale égale : la paire de fous compense la structure.} Bd6)
+  (4. exf5 {[%name 4.exf5]} e4 {Chasse le cavalier.} 5. Qe2
+    (5. Bxc6 dxc6 {On reprend vers le centre : le fou c8 vise f5.} 6. Ne5 Bxf5 7. d4 exd3 8. Nxd3 Qe7+ {Développement rapide et paire de fous.})
+    (5. Ng1 Qg5 {! La dame attaque g2 et f5.} 6. g4 h5 7. d3 Qxg4 8. Qxg4 hxg4 {Les Noirs ont récupéré le pion avec une bonne finale.})
+    (5. Nd4 {[%name Piège : 5.Cd4 ?]} Nxd4 6. Qh5+ Ke7 {Le roi noir est exposé mais les Noirs ont une pièce de plus.})
+    5... Qe7 6. Bxc6 dxc6 7. Nd4 Qe5 {Le pion f5 va tomber et les Noirs ont la paire de fous.})
+  (4. Bxc6 {[%name 4.Fxc6]} dxc6 5. Nxe5
+    (5. exf5 e4 {! Le cavalier f3 est chassé.} 6. Qe2 Bxf5 7. d3 Qe7 {Les Noirs récupèrent le pion avec la paire de fous.})
+    (5. Nc3 Nf6 6. exf5 Bd6 7. O-O O-O {Le pion f5 tombera : ...Fxf5 et colonne f ouverte.})
+    (5. d3 fxe4 6. dxe4 Bd6 {Puis ...Cf6 et ...0-0 : la colonne f est ouverte.} 7. O-O Nf6)
+    5... Qd4 {Double attaque e5 et e4.} 6. Nf3
+      (6. Qh5+ {[%name Piège : 6.Dh5+ ?]} g6 7. Nxg6 hxg6 {! On prend : la tour h8 est protégée par la dame.} 8. Qxg6+ Kd8 {Une pièce de plus contre deux pions.})
+      Qxe4+ 7. Qe2 Qxe2+ 8. Kxe2 {Finale égale : la paire de fous compense la structure.} Bd6)
   (4. O-O {[%name 4.0-0]} fxe4 5. Bxc6 dxc6 6. Nxe5 Qd4 {La dame attaque e5 et prépare ...Dxe5.} 7. Qh5+ g6 8. Nxg6 hxg6 9. Qxg6+ Kd8 {Le roi part à l'aile dame : les Noirs ont une pièce contre deux pions.})
-  (4. Qe2 {[%name 4.De2]} fxe4 5. Qxe4 Nf6 6. Qe2 Bd6 {Puis ...0-0 et ...Rh8 : jeu actif.})
+  (4. Qe2 {[%name 4.De2]} fxe4 5. Qxe4 Nf6 6. Qe2
+    (6. Qxe5+ {[%name Piège : 6.Dxe5+ ??]} Nxe5 {Le cavalier c6 protégeait e5 : la dame est perdue.} 7. Nxe5 c6)
+    6... Bd6 {Puis ...0-0 et ...Rh8 : jeu actif.})
 4... fxe4 5. Nxe4 d5 {Le coup clé : le centre noir gagne du temps sur le cavalier.}
 6. Nxe5 {[%name 6.Cxe5 (ligne principale)]}
   (6. Ng3 {[%name 6.Cg3]} Bg4 {On cloue le cavalier f3 qui défend e5.} 7. h3 Bxf3 8. Qxf3 Qd6 {Le centre noir est solide : ...Cf6, ...0-0-0.})
 6... dxe4 7. Nxc6 Qg5 {Pas 7...bxc6 ? 8.Fxc6+ ! et le fou prend la tour a8.}
-8. Qe2 Nf6
+8. Qe2
+  (8. O-O {[%name Piège : 8.0-0 ?]} Qxb5 {Le fou b5 tombe et le cavalier c6 est attaqué.} 9. Nd4 Qd5)
+  (8. Bc4 {[%name Piège : 8.Fc4 ?]} Nf6 9. Nd4 Qxg2 {La tour h1 est attaquée : avantage noir.} 10. Rf1 Bg4 {! Menace ...Fxe2 et la dame blanche est en danger.})
+8... Nf6
   (8... Bd7 {Moins précis.})
 9. f4 {[%name 9.f4 (théorie)]}
   (9. Nxa7+ Bd7 10. Bxd7+ Nxd7 {Les Noirs ont une avance de développement.} 11. Nb5 Qxg2 {Le pion g2 tombe : la tour h1 est menacée.} 12. Qf1 Qxf1+ 13. Kxf1 {Finale équilibrée.})

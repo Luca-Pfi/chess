@@ -1,0 +1,48 @@
+[Event "1...e5 contre 2.Cf3 (hors Italienne et Espagnole)"]
+[Black "Répertoire"]
+
+{Après 1.e4 e5 2.Cf3 Cc6, tout sauf 3.Fc4 (deux cavaliers / Fritz) et 3.Fb5 (Jaenisch) : Écossaise, quatre cavaliers, Ponziani. Des lignes solides où la moindre imprécision blanche est punie.}
+1. e4 e5 2. Nf3 Nc6 {[%name 1...e5 contre 2.Cf3]}
+3. d4 {[%name Écossaise : 3.d4]}
+  (3. Nc3 {[%name Quatre cavaliers : 3.Cc3]} Nf6 4. Bb5
+    (4. d4 exd4 5. Nxd4 Bb4 {On cloue le Cc3 et on vise e4.} 6. Nxc6 bxc6 7. Bd3 d5 {Le centre noir est solide : ...0-0, ...Te8, ...c5.} 8. exd5 O-O 9. O-O)
+    (4. Bc4 Nxe4 {Le coup de la fourchette, comme dans les deux cavaliers : si 5.Cxe4 d5 !, la pièce revient.} 5. Nxe4 d5 6. Bd3 dxe4 7. Bxe4 Bd6 {Jeu égal et actif.})
+    (4. d3 d5 {On prend le centre tout de suite.} 5. exd5 Nxd5 6. Be2 Bc5 {Développement rapide : ...0-0, ...f6 ou ...Te8.})
+    (4. g3 d5 5. exd5 Nxd5 6. Bg2 Nxc3 7. bxc3 Bd6 {Puis ...0-0 et ...Te8 : le pion e5 tient tout seul.})
+    (4. a3 d5 {Contre les coups d'attente : ...d5 et le centre est à toi.} 5. exd5 Nxd5 6. Bb5 Nxc3 7. bxc3 Bd6)
+    4... Nd4 {[%name Rubinstein : 4...Cd4 !] Ton coup : un coup piège. Le cavalier attaque le fou b5 et le cavalier f3.}
+      (4... a6 {Tu le joues parfois : jouable, mais 4...Cd4 ! est plus piégeux.})
+    5. Nxd4
+      (5. Nxe5 {[%name Le piège : 5.Cxe5 ?] Le pion semble gratuit...} Qe7 {! La dame attaque e5 et e4.} 6. Nf3 Nxb5 7. Nxb5 Qxe4+ {Le pion revient avec un excellent jeu.} 8. Qe2 Qxe2+ 9. Kxe2 Nd5 {Les cavaliers noirs sont très actifs : ...a6, ...c6.})
+      (5. Ba4 Bc5 {Le fou vise f2 : si 6.Cxe5 ?, 6...0-0 ! avec de grosses menaces sur e4 et f2.} 6. Nxe5 O-O 7. Nd3 Bb6 8. e5 Ne8 {Puis ...d6 : les pièces noires vont attaquer le centre blanc.})
+      (5. O-O Nxb5 6. Nxb5 c6 7. Nc3 d6 {La paire de fous et une position très solide : ...Fe7, ...0-0.} 8. d4 Qc7)
+      (5. Bc4 c6 {On prépare ...d5.} 6. Nxe5 d5 7. exd5 Bd6 8. Nf3 Qe7+ {! Le roi blanc est gêné et les pièces noires arrivent.})
+      (5. Be2 d6 6. O-O c6 {...Fe7, ...0-0 : solide.})
+    5... exd4 6. e5 dxc3 7. exf6 Qxf6 8. dxc3 Bc5 {Position égale et ouverte : ...0-0, ...d6 et les fous sont actifs.} 9. Qe2+ Qe6)
+  (3. c3 {[%name Ponziani : 3.c3]} d5 {Ton coup, et le meilleur : on frappe au centre avant que d4 n'arrive.} 4. d4
+    (4. exd5 Qxd5 5. d4 Bg4 {On met la pression sur d4.} 6. Be2 O-O-O {Le grand roque pour attaquer d4 et le roi blanc.} 7. h3 Bf5)
+    (4. Qa4 Bd7 {On rompt le clouage.} 5. exd5 Nd4 {! Le cavalier attaque la dame.} 6. Qd1 Nxf3+ 7. Qxf3 Nf6 {Les Noirs récupèrent le pion d5 : ...Fd6, ...0-0.} 8. Bc4 Bd6)
+    (4. Bb5 dxe4 5. Nxe5 Qg5 {! La dame attaque le cavalier e5 et le pion g2 : les Noirs sont mieux.})
+    4... dxe4 {Ton coup : le cavalier f3 est chassé et la dame noire arrive en d5.} 5. Nxe5 Nxe5 6. dxe5 Qxd1+ 7. Kxd1 Ne7 {Finale agréable : ...Cg6, ...Fe6, ...0-0-0 et le pion e5 est faible.})
+  (3. Be2 Nf6 4. Nc3 d5 {Contre les coups passifs, prends le centre.} 5. exd5 Nxd5 6. Bb5 Nxc3 7. bxc3 Bd6)
+  (3. d3 Nf6 4. Be2 d5 {Le centre est à toi : ...Fe7 et ...0-0.} 5. Nbd2 Be7)
+  (3. Nxe5 {[%name 3.Cxe5 ?]} Nxe5 4. d4 Ng6 {! Le cavalier se replie : une pièce de plus contre un pion.} 5. c4 Bb4+ 6. Nc3 c5)
+3... exd4
+4. Nxd4 {[%name Écossaise : 4.Cxd4]}
+  (4. c3 {[%name Gambit Göring : 4.c3]} d5 {Ton coup : on rend le pion pour se développer vite.} 5. exd5 Qxd5 6. cxd4 Bg4 {Pression sur d4 et f3.} 7. Be2 Bb4+ 8. Nc3 Bxf3 9. Bxf3 Qc4 {! La dame empêche le roque : ...Cge7, ...0-0-0.})
+  (4. Bc4 {[%name Gambit écossais : 4.Fc4]} Bc5 {Ton coup : le fou défend d4 et vise f2.} 5. O-O
+    (5. c3 Nf6 6. e5 d5 7. Bb5 Ne4 {Le cavalier e4 est très fort.} 8. cxd4 Bb6 9. Nc3 O-O)
+    (5. Ng5 Nh6 {! On défend f7.} 6. Nxf7 Nxf7 7. Bxf7+ Kxf7 8. Qh5+ g6 9. Qxc5 d6 {Deux pièces pour une tour : les Noirs sont bien.})
+    5... d6 6. c3 Bg4 {Le clouage : si 7.Db3, 7...Fxf3 8.Fxf7+ Rf8 9.Fxg8 ? Txg8 et les Noirs sont mieux.} 7. Qb3 Bxf3 8. Bxf7+ Kf8 9. gxf3 d3 {! Le pion d3 gêne tout le développement blanc : ...Ce5 et le fou f7 sera pris.})
+4... Qf6 {[%name Ton coup : 4...Df6] Ton coup préféré (31 parties, 61 %) : la dame attaque d4 et f2, et ...Fc5 suivra avec la menace ...Dxf2#.}
+  (4... Nf6 {Le choix de l'ordi (+0,2) : 5.Cxc6 bxc6 6.e5 De7 7.De2 Cd5. Plus théorique, moins piégeux.})
+5. Nb3
+  (5. Nb5 {[%name 5.Cb5 ?!]} Bc5 {! Menace ...Dxf2#.} 6. Qd2 Bb6 7. N1c3 Nge7 {Puis ...0-0 et ...d5 : les pièces noires sont très actives.} 8. Qf4 Qxf4 9. Bxf4 d6 {On protège c7 (et pas 9...Fxf2+ ? 10.Rxf2 puis Cxc7+).})
+  (5. Nf3 Bb4+ {On développe avec échec.} 6. c3 Bc5 7. Be2 Nge7 {Puis ...0-0 et ...d5.} 8. O-O O-O)
+  (5. Be3 Bc5 {Le fou défend d4 indirectement : si 6.Cxc6 ?, 6...Fxe3 7.fxe3 Dxc6.} 6. c3 Nge7 7. Bc4 Bb6 8. O-O O-O)
+  (5. Nxc6 Bc5 {! Menace ...Dxf2# : les Blancs n'ont pas le temps de reprendre.} 6. Qf3 bxc6 {Puis ...Ce7, ...0-0, ...d5.} 7. Nc3 Qxf3 8. gxf3 d6)
+  (5. c3 Bc5 6. Be3 Nge7 7. Bc4 Ne5 {Le cavalier vise c4 et f3.} 8. Be2 Qg6)
+5... Qg6 {La dame attaque e4 et g2.}
+6. f3
+  (6. Nc3 Bb4 7. Bd3 Qxg2 {! Le pion g2 n'était plus défendu : la tour h1 est attaquée.})
+6... Nf6 7. Nc3 Bb4 {Pression sur e4 : ...0-0, ...d5 et ...Te8.} 8. Bd2 O-O

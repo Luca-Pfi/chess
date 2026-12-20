@@ -23,5 +23,5 @@ export const PROFILE = {
     "Smith-Morra : 102 parties, 46 %",
     "Englund : 172 parties, 47 %",
   ],
-  outside: "Hors de ton répertoire mais fréquent : contre 1...g6 (31 parties), 1...d6 (21) et 1...b6 (18) avec les Blancs ; contre la partie du fou 2.Fc4 (55), l'Écossaise 3.d4 (45) et les quatre cavaliers 3.Cc3 (35) avec les Noirs.",
+  outside: "Hors de ton répertoire mais fréquent : contre 1...g6 (31 parties), 1...d6 (21) et 1...b6 (18) avec les Blancs. Avec les Noirs, les 2es coups rares (2.Fc4, 2.Cc3, 2.d4, 2.f4, 2.d3, 2.Dh5) et l'Écossaise / les quatre cavaliers ont maintenant leur propre répertoire.",
 };

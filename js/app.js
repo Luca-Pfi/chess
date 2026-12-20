@@ -59,5 +59,17 @@ const refreshNt = () => { nt.textContent = getSetting('notation') === 'en' ? 'an
 nt.addEventListener('click', () => { setSetting('notation', getSetting('notation') === 'en' ? 'fr' : 'en'); refreshNt(); render(); });
 refreshNt();
 
+// taille de l'échiquier (proportion de la hauteur d'écran disponible)
+const SCALES = [0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2];
+const applyScale = () => document.documentElement.style.setProperty('--board-scale', getSetting('boardScale') || 1);
+const stepScale = (d) => {
+  const cur = getSetting('boardScale') || 1;
+  let i = SCALES.findIndex(x => Math.abs(x - cur) < 0.01); if (i < 0) i = SCALES.indexOf(1);
+  setSetting('boardScale', SCALES[Math.max(0, Math.min(SCALES.length - 1, i + d))]); applyScale();
+};
+document.getElementById('board-smaller').addEventListener('click', () => stepScale(-1));
+document.getElementById('board-bigger').addEventListener('click', () => stepScale(1));
+applyScale();
+
 if (!window.REPERTOIRE) app.innerHTML = '<div class="panel"><h2>Données manquantes</h2><p>Le fichier <code>data/repertoire.js</code> est introuvable. Lance <code>npm run build</code>.</p></div>';
 else render();

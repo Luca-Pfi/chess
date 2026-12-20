@@ -93,7 +93,7 @@ function layout(app, mode, withBoard = true) {
   <div class="op-header"><h1 style="font-size:1.4rem">${m.ico} ${m.title}</h1>
     <div class="btn-row" style="margin-left:auto"><a class="btn small" href="#/entrainement/${mode}">Changer les réglages</a><a class="btn small" href="#/entrainement">Quitter</a></div></div>
   <div class="session-bar"><span id="count"></span><div class="progress"><span id="bar" style="width:0%"></span></div><span id="score"></span></div>
-  ${withBoard ? `<div class="board-layout">
+  ${withBoard ? `<div class="board-layout train">
     <div class="board-col"><div class="board" id="board"></div>
       <div class="board-tools"><div class="btn-row"><button class="btn small" id="flip">⟲ Retourner</button></div><div class="btn-row" id="tools"></div></div></div>
     <div><div class="train-status" id="status"></div>

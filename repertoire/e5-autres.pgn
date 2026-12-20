@@ -1,0 +1,58 @@
+[Event "1...e5 contre les autres 2es coups"]
+[Black "Répertoire"]
+
+{Après 1.e4 e5, contre tout sauf 2.Cf3 : partie du fou, Viennoise, partie du centre et gambit danois, gambit du roi, 2.d3 et l'attaque « du berger » 2.Dh5. Des réponses saines, avec des pièges à chaque fois.}
+1. e4 e5 {[%name 1...e5 : les autres coups]}
+2. Bc4 {[%name Partie du fou : 2.Fc4]}
+  (2. Nc3 {[%name Viennoise : 2.Cc3]} Nf6 {Ton coup : on attaque e4 tout de suite.} 3. f4
+    (3. Bc4 Nxe4 {! Le coup de la fourchette : e4 tombe et ...d5 suivra.} 4. Qh5
+      (4. Nxe4 d5 {La fourchette récupère la pièce.} 5. Bd3 dxe4 6. Bxe4 Bd6 {Les Noirs ont la paire de fous et un développement facile : ...0-0, ...f5.} 7. d4 O-O)
+      (4. Bxf7+ Kxf7 5. Nxe4 d5 {Le roi noir est un peu exposé mais les Noirs ont la paire de fous et le centre : ...Rg8, ...Fe6.} 6. Qf3+ Kg8)
+      4... Nd6 {On défend f7 et on attaque le fou c4.} 5. Bb3 Be7 {Le plus sûr : on évite les complications de 5...Cc6 (Frankenstein-Dracula).} 6. Nf3 Nc6 7. Nxe5 O-O {Les Noirs ont rattrapé le développement : ...Cd4, ...Ff6.} 8. O-O Nxe5 9. Qxe5 Bf6)
+    (3. Nf3 Nc6 {On rejoint les quatre cavaliers : voir « Écossaise, quatre cavaliers, Ponziani ».})
+    (3. g3 d5 4. exd5 Nxd5 5. Bg2 Nxc3 6. bxc3 Bc5 {Développement rapide : ...0-0, ...Cc6, ...Te8.} 7. Nf3 Nc6)
+    (3. d3 Bb4 {On cloue le Cc3 : ...0-0, ...d5.} 4. Nf3 O-O 5. Be2 Re8 6. O-O c6)
+    3... d5 {Ton coup : la contre-attaque au centre.} 4. fxe5
+      (4. exd5 Nxd5 {! Le cavalier attaque c3 : si 5.fxe5 Cxc3 6.bxc3 Dh4+ !.} 5. fxe5 Nxc3 6. bxc3 Qh4+ 7. Ke2 Bg4+ 8. Nf3 Nc6 {Le roi blanc est au centre : ...0-0-0 et ...Fc5, attaque gagnante.})
+      (4. d3 d4 {On gagne de l'espace avec tempo.} 5. Nce2 exf4 6. Nxf4 Nc6 {Les pièces noires sont actives : ...Fd6, ...0-0.} 7. Nf3 Bd6)
+    4... Nxe4 5. Nf3
+      (5. Qf3 {L'attaque Paulsen : tu la connais avec les Blancs !} Nc6 6. Bb5 {Si 6.Cxe4 ?, 6...Cd4 ! gagne pour les Noirs.} Nxc3 7. dxc3 Qh4+ 8. g3 Qe4+ 9. Qxe4 dxe4 {Finale égale : ...Fd7, ...0-0-0.} 10. Bf4 Bd7)
+      (5. d3 Nxc3 6. bxc3 d4 {! On gagne de l'espace et on enferme le fou c1.} 7. Nf3 Nc6 8. cxd4 Bb4+ {! Le fou gagne du temps avant ...Cxd4.})
+      (5. Nxe4 dxe4 6. d4 exd3 {On reprend en passant.} 7. Qxd3 Qxd3 8. Bxd3 Nc6 {Finale agréable : le pion e5 blanc est isolé.})
+    5... Bc5 {Le fou vise g1 et empêche d4 : le roque blanc est gêné.} 6. d4 Bb4 7. Bd2 c5 {On attaque d4 : les Noirs sont très actifs.} 8. Bd3 Nxd2 9. Qxd2 Nc6)
+  (2. d4 {[%name Partie du centre : 2.d4]} exd4 3. Qxd4
+    (3. c3 {[%name Gambit danois : 3.c3]} d5 {Ton coup : on rend le pion pour ouvrir le jeu.} 4. exd5 Qxd5 5. cxd4 Nc6 6. Nf3 Bb4+ 7. Nc3 Bg4 {Pression sur d4 et f3.} 8. Be2 Bxf3 9. Bxf3 Qc4 {! La dame empêche le roque : ...Cge7, ...0-0-0.})
+    (3. Nf3 Nc6 {On rejoint l'Écossaise : après 4.Cxd4, ton 4...Df6.})
+    (3. Bc4 Nc6 4. Nf3 Nf6 {On rejoint les deux cavaliers (4.d4 exd4 5.e5 d5 !).})
+    3... Nc6 {Tempo sur la dame.} 4. Qe3
+      (4. Qa4 Bc5 {Le fou vise f2 : ...d6, ...Cge7, ...0-0.} 5. Nf3 d6 6. Bg5 Nge7)
+      (4. Qd1 Nf6 {La dame est revenue à la maison : on a gagné deux temps.} 5. Nc3 Bb4 6. Bd3 d5 {Ouverture du centre avec une avance de développement.})
+      (4. Qd3 Nf6 5. Nc3 Bb4 6. Bd2 O-O {...Te8 et ...d5 : la dame d3 sera chassée.})
+    4... Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 {Pression sur e4.} 8. Qg3 Nxe4 {! Le pion e4 tombe : si 9.Cxe4 Txe4 10.Fxb4 Txb4, un pion de plus.} 9. Nxe4 Rxe4 10. Bxb4 Rxb4 11. a3 Ra4 {Un pion de plus pour les Noirs.})
+  (2. f4 {[%name Gambit du roi : 2.f4]} exf4 {Ton coup : on accepte le gambit.} 3. Nf3
+    (3. Bc4 Qh4+ {L'échec gêne le roque.} 4. Kf1 d5 {On rend le pion pour ouvrir les lignes.} 5. Bxd5 g5 6. Nf3 Qh5 {Les Noirs gardent le pion f4 : ...Fg7, ...Ce7.} 7. h4 h6)
+    3... g5 {Le meilleur coup : on garde le pion f4 et on menace ...g4.} 4. Bc4
+      (4. h4 g4 5. Ne5 Nf6 {On attaque e4.} 6. d4 d6 7. Nd3 Nxe4 8. Bxf4 Bg7 {Un pion de plus et une bonne position.})
+      (4. d4 g4 5. Ne5 Qh4+ {L'échec gagne du temps.} 6. g3 fxg3 7. Qxg4 Qxg4 {On échange les dames : le pion g3 reste très gênant pour les Blancs.})
+    4... g4 {On chasse le cavalier : si 5.0-0 (gambit Muzio), gxf3 6.Dxf3 Df6 ! et les Noirs ont une pièce de plus.} 5. O-O gxf3 6. Qxf3 Qf6 {La dame défend f7 et f4 : ...Cc6, ...Ch6. Défends-toi avec précision.} 7. d3 Nc6 8. Bxf4 Nd4 {! Le cavalier attaque la dame f3 et le pion c2.})
+  (2. d3 {[%name 2.d3]} Nf6 {Pas 2...h6 ?! (tu le joues souvent, 27 %) : on développe plutôt les pièces.} 3. Nf3
+    (3. Nc3 Bb4 {On cloue le Cc3 : ...0-0, ...d5.} 4. Nf3 O-O 5. Be2 Re8)
+    (3. g3 d5 4. exd5 Qxd5 {La dame est centralisée : ...Cc6, ...Fg4.} 5. Nf3 Nc6)
+    3... Nc6 4. g3 d5 {Le centre est à toi.} 5. exd5 Qxd5 6. Bg2 Bg4 {Les pièces noires sont actives : ...0-0-0.})
+  (2. Qh5 {[%name 2.Dh5 (le coup du berger)]} Nc6 {On défend e5.} 3. Bc4 g6 {! Le coup clé : on chasse la dame et on bloque la diagonale h5-f7.} 4. Qf3 Nf6 {On défend f7 et on se développe.} 5. Ne2
+    (5. g4 Nd4 {! La dame est attaquée et c2 aussi : les Noirs gagnent du matériel.} 6. Qd1 d5 {Le centre explose : avantage noir décisif.})
+    (5. Qb3 Nd4 {! Le cavalier attaque la dame et c2.} 6. Bxf7+ Ke7 {Le roi est en sécurité : ...Rxf7 n'est pas nécessaire, la menace ...Cxb3 reste.})
+    5... Bg7 6. d3 d6 7. Nbc3 O-O {Les Noirs sont mieux développés : la dame f3 deviendra une cible (...Cd4, ...Fg4).})
+  (2. Qf3 {[%name 2.Df3]} Nf6 3. Bc4 c6 {On prépare ...d5 et ...b5.} 4. Nc3 b5 5. Bb3 b4 {Le cavalier c3 est chassé.} 6. Na4 d5)
+2... Nf6 {Ton coup : on attaque e4 tout de suite.}
+3. d3
+  (3. Nc3 Nxe4 {! Le coup de la fourchette : si 4.Cxe4 d5 et la pièce revient.} 4. Qh5
+    (4. Nxe4 d5 5. Bd3 dxe4 6. Bxe4 Bd6 {La paire de fous : ...0-0, ...f5.} 7. d4 O-O)
+    4... Nd6 {On défend f7.} 5. Bb3 Be7 {Le plus sûr.} 6. Nf3 Nc6 7. Nxe5 O-O {...Cd4 et ...Ff6 : les Noirs ont rattrapé le développement.} 8. O-O Nxe5 9. Qxe5 Bf6)
+  (3. d4 exd4 4. Nf3 Nc6 {On rejoint les deux cavaliers : 5.e5 d5 !.})
+  (3. Nf3 Nxe4 {! Le pion e4 n'est plus défendu (3...Cc6 rejoint les deux cavaliers, mais 3...Cxe4 est plus fort).})
+  (3. Qe2 Bc5 {Le fou vise f2 : ...0-0, ...d5.} 4. Nf3 O-O 5. d3 c6)
+3... c6 {Le meilleur coup : on prépare ...d5 et le fou c4 n'aura plus de belle diagonale.}
+4. Nf3
+  (4. Bb3 a5 {! On menace ...a4 qui enferme le fou.} 5. a4 d5 6. Nf3 Bd6 {Puis ...Fe6 et ...0-0 : un centre idéal.})
+4... d5 5. Bb3 a5 {! La menace ...a4 oblige les Blancs à réagir : si 6.a3 ?, a4 7.Fa2 dxe4 et le fou a2 est enfermé.} 6. a4 Bd6 {Puis ...Fe6, ...Cbd7 et ...0-0 : les Noirs ont le centre.} 7. Nc3 Be6
